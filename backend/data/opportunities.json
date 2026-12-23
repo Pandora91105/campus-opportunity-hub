@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Volunteer Mengajar",
+    "category": "Volunteer",
+    "description": "Mendampingi belajar anak di sekitar kampus.",
+    "status": "Dibuka"
+  },
+  {
+    "id": 2,
+    "title": "Panitia Seminar Teknologi",
+    "category": "Kepanitiaan",
+    "description": "Divisi acara, publikasi, dan logistik.",
+    "status": "Dibuka"
+  },
+  {
+    "id": 3,
+    "title": "Asisten Laboratorium",
+    "category": "Laboratorium",
+    "description": "Membantu praktikum dan riset laboratorium.",
+    "status": "Ditutup"
+  },
+  {
+    "id": 4,
+    "title": "Anggota Baru UKM Fotografi",
+    "category": "UKM dan organisasi",
+    "description": "Belajar fotografi dan dokumentasi acara.",
+    "status": "Dibuka"
+  },
+  {
+    "id": 5,
+    "title": "Magang Unit Kampus",
+    "category": "Magang",
+    "description": "Pengalaman kerja di unit internal kampus.",
+    "status": "Dibuka"
+  },
+  {
+    "id": 6,
+    "title": "Seminar Karier",
+    "category": "Pelatihan dan seminar",
+    "description": "Persiapan CV dan wawancara kerja.",
+    "status": "Dibuka"
+  }
+]
