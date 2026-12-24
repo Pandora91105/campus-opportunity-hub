@@ -14,17 +14,26 @@
   <button data-cmd="toggleItalic"><i>I</i></button>
   <button data-cmd="toggleUnderline"><u>U</u></button>
   <input type="color" id="warna" aria-label="Warna teks">
-  <button class="btn" data-simpan="upload">{{ "Update" if post.id else "Upload" }}</button>
+  <button class="btn" data-simpan="upload">{{ "Kirim ulang" if post.status == "rejected" else "Kirim untuk validasi" }}</button>
   <button data-simpan="draft">Draft</button>
-  <button id="bukaSetting">Page Settings</button>
+  <button id="bukaSetting">Ringkasan & gambar</button>
+</div>
+{% if post.status == "rejected" %}<p class="catatan">Catatan admin: {{ post.catatan_admin }}</p>{% endif %}
+<div class="metadata">
+  <label>Kategori
+    <select id="kategori">{% for k in categories %}<option {{ 'selected' if post.get('kategori', 'Magang') == k }}>{{ k }}</option>{% endfor %}</select>
+  </label>
+  <label>Minat (pisahkan dengan koma)
+    <input id="minat" value="{{ post.get('minat', [])|join(', ') }}" placeholder="Design, Marketing">
+  </label>
 </div>
 <fieldset id="setting" hidden>
   <label>Ringkasan <textarea id="ringkasan" maxlength="300">{{ post.ringkasan }}</textarea></label>
   <label>URL thumbnail <input id="thumbnail" type="url" value="{{ post.thumbnail }}"></label>
 </fieldset>
 <div id="kertas">
-  <input id="judul" placeholder="Header Here" value="{{ post.judul }}">
-  <div id="editor"></div>
+  <input id="judul" placeholder="Judul lowongan" aria-label="Judul lowongan" maxlength="160" value="{{ post.judul }}">
+  <div id="editor" contenteditable="true" role="textbox" aria-label="Isi lowongan" aria-multiline="true">{{ post.isi|safe }}</div>
   <select id="blok" aria-label="Tambah blok">
     <option value="">+ Choose a Block</option><option value="h2">Heading</option>
     <option value="ul">Bullet list</option><option value="ol">Numbered list</option>
@@ -32,7 +41,8 @@
   </select>
 </div>
 <p id="pesan" role="status"></p>
-<script>window.POST = {{ {"id": post.id or "", "isi": post.isi or ""}|tojson }};</script>
+<script>window.POST = {{ {"id": post.id or ""}|tojson }};</script>
+<script defer src="/simpan.js"></script>
 <script type="module" src="{{ url_for('static', filename='editor.js') }}"></script>
 {% endblock %}
 

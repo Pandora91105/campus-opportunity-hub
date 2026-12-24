@@ -1,0 +1,8 @@
+<div class="reading">
+  <p class="category">{{ post.kategori or "Lainnya" }}</p>
+  <h1>{{ post.judul }}</h1>
+  {% if post.ringkasan %}<p class="summary">{{ post.ringkasan }}</p>{% endif %}
+  {% if post.thumbnail %}<img class="hero-image" referrerpolicy="no-referrer" src="{{ post.thumbnail }}" alt="">{% endif %}
+  <div class="content">{{ post.isi|safe }}</div>
+  {% if post.minat %}<p>Minat · {{ post.minat|join(", ") }}</p>{% endif %}
+</div>

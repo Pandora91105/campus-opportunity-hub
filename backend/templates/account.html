@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block isi %}
+<div class="reading">
+<h1>My Account</h1>
+<dl><dt>Username</dt><dd>{{ g.user.username }}</dd><dt>Email</dt><dd>{{ g.user.email }}</dd><dt>Jenis akun</dt><dd>{{ g.user.role|capitalize }}</dd></dl>
+{% if g.user.role == 'admin' %}<a class="btn" href="{{ url_for('admin.daftar') }}">Validation Request</a>
+{% elif g.user.role == 'rekruter' %}<a class="btn" href="/post">Kelola lowongan</a>
+{% else %}<a class="btn" href="/blogs">Jelajahi peluang</a>{% endif %}
+</div>
+{% endblock %}

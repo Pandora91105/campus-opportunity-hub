@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Tinjau lowongan · {{ post.judul }}{% endblock %}
+{% block footer %}{% endblock %}
+{% block isi %}
+<a class="return" href="{{ url_for('admin.daftar') }}"><img src="/img/back.svg" alt="">Post Request</a>
+<div class="review-layout">
+  {% include "isi_post.html" %}
+  <section class="decision">
+    <span class="badge {{ post.status }}">{{ label|lower }}</span>
+    <h2>Rekruter</h2>
+    <p>{{ email }}</p>
+    {% if post.status == "review" %}
+    <form method="post" id="keputusan">
+      <input type="hidden" name="csrf" value="{{ csrf_token() }}">
+      <input type="hidden" name="versi" value="{{ post.diubah }}">
+      <button class="btn" name="aksi" value="accept" formnovalidate>Accept</button>
+      <hr>
+      <label for="reason">Alasan penolakan</label>
+      <textarea id="reason" required maxlength="1000" rows="5" name="catatan" placeholder="Jelaskan apa yang perlu diperbaiki rekruter."></textarea>
+      <button class="reject" name="aksi" value="reject">Reject</button>
+    </form>
+    {% elif post.status == "rejected" %}
+    <h2>Alasan penolakan</h2><p class="catatan">{{ post.catatan_admin }}</p>
+    {% else %}
+    <a href="/blog/{{ post.id }}">Lihat publikasi</a>
+    {% endif %}
+  </section>
+</div>
+{% endblock %}

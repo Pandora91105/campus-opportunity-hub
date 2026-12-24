@@ -3,7 +3,7 @@
 <link rel="stylesheet" href="{{ url_for('static', filename='filter.css') }}">
 <div id="tabs">
   <button class="aktif" data-category="">Semua</button>
-  {% for k in ["Magang","Organisasi","UKM","Volunteer","Seminar"] %}<button data-category="{{ k }}">{{ k }}</button>{% endfor %}
+  {% for k in categories %}<button data-category="{{ k }}">{{ k }}</button>{% endfor %}
 </div>
 <div class="filter">
   <button id="buka" aria-expanded="false" aria-controls="panel">

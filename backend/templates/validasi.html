@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Post Request · Campus Opportunity Hub{% endblock %}
+{% block layout %}requests{% endblock %}
+{% block footer %}{% endblock %}
+{% block isi %}
+<h1><a href="/" aria-label="Kembali ke beranda"><img src="/img/back.svg" alt=""></a>Post Request</h1>
+<div class="review-tabs" aria-label="Filter status">
+  {% for key, name in [('all','All'),('review','Need to be reviewed'),('posted','Accepted'),('rejected','Rejected')] %}
+  <a href="{{ url_for('admin.daftar',status=key) }}" {% if tab == key %}aria-current="page"{% endif %}>{{ name }}</a>
+  {% endfor %}
+</div>
+<section aria-label="Daftar pengajuan">
+  {% for p in posts %}
+  <a class="request" href="{{ url_for('admin.detail',pid=p.id) }}">
+    <div class="cover"><span aria-hidden="true">{{ p.kategori or "Campus" }}</span>
+      {% if p.thumbnail %}<img src="{{ p.thumbnail }}" referrerpolicy="no-referrer" alt="" loading="lazy">{% endif %}
+    </div>
+    <div class="preview"><h2>{{ p.judul }}</h2><p>{{ p.ringkasan or p.isi|striptags|truncate(220) }}</p></div>
+    <span class="sender">{{ emails.get(p.rekruter_id, "Email tidak tersedia") }}</span>
+    <span class="badge {{ p.status }}">{{ labels[p.status]|lower }}</span>
+  </a>
+  {% else %}
+  <div class="empty">
+    <h2>{{ 'Belum ada pengajuan' if tab == 'all' else 'Belum ada lowongan untuk status ini' }}</h2>
+    {% if tab == 'all' %}<p>Lowongan yang dikirim rekruter akan muncul di sini.</p>{% else %}<a href="{{ url_for('admin.daftar') }}">Lihat semua pengajuan</a>{% endif %}
+  </div>
+  {% endfor %}
+</section>
+{% endblock %}

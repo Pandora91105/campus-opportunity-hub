@@ -28,7 +28,9 @@ async function loadList() {
     message.textContent = items.length ? "" : "Tidak ada hasil. Coba kata kunci lain.";
     for (const item of items) {
       const card = add(list, "article", "", "card");
-      add(card, "h2", item.title);
+      const title = add(card, "h2", "");
+      if (item.url) add(title, "a", item.title).href = item.url;
+      else title.textContent = item.title;
       add(card, "span", item.status, item.status === "Dibuka" ? "status" : "status closed");
       add(card, "p", `${item.category}. ${item.description}`);
     }

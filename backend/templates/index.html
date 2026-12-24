@@ -4,13 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Campus Opportunity Hub</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/nav.css">
+  <script defer src="/menu.js"></script>
 </head>
 <body>
+  {% include "nav.html" %}
   <header>
     <p class="brand">Campus Opportunity Hub</p>
     <h1>Temukan kesempatanmu di kampus</h1>
-    <p>Data contoh untuk pengembangan.</p>
+    <p>Cari magang, organisasi, UKM, seminar, dan kegiatan relawan.</p>
   </header>
   <main>
     <div class="filters">
@@ -19,6 +22,10 @@
     </div>
     <p id="message" role="status">Memuat data...</p>
     <div id="list" class="grid"></div>
+    <section id="about">
+      <h2>About Campus Opportunity Hub</h2>
+      <p>Mahasiswa Telkom University dapat mencari peluang sesuai minat. Rekruter bisa mengirim lowongan untuk ditinjau admin sebelum tayang.</p>
+    </section>
   </main>
   <script src="app.js"></script>
 </body>

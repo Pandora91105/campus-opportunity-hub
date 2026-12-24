@@ -30,7 +30,8 @@ async function muat() {
     const items = await getJSON(`/api/opportunities?${params}`);
     if (request !== latest) return;
         $("#daftar").replaceChildren(...items.map((item) => {
-      const card = document.createElement("div");
+      const card = document.createElement(item.url ? "a" : "div");
+      if (item.url) card.href = item.url;
       card.className = "kartu";
       card.innerHTML = `
         <div class="gambar">
@@ -46,7 +47,12 @@ async function muat() {
       card.querySelector("h2").textContent = item.title;
       card.querySelector("p").textContent = item.description;
       if (item.image) {
-        card.querySelector(".gambar").style.backgroundImage = `url("/${item.image}")`;
+        const img = document.createElement("img");
+        img.alt = "";
+        img.referrerPolicy = "no-referrer";
+        img.src = item.image;
+        img.onerror = () => img.remove();
+        card.querySelector(".gambar").prepend(img);
       }
       return card;
     }));
@@ -99,7 +105,9 @@ document.querySelectorAll("[data-category]").forEach((button) => button.onclick 
   muat();
 });
 
-["Magang", "Organisasi", "UKM", "Volunteer", "Seminar"].forEach((name) => checkbox("type", name));
+document.querySelectorAll("[data-category]").forEach(b => {
+  if (b.dataset.category) checkbox("type", b.dataset.category);
+});
 getJSON("/api/interests")
   .then((names) => names.forEach((name) => checkbox("interest", name)))
   .catch(console.error);

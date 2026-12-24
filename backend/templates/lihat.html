@@ -1,2 +1,6 @@
 {% extends "base.html" %}
-{% block isi %}<div id="kertas"><h1>{{ post.judul }}</h1>{{ post.isi|safe }}</div>{% endblock %}
+{% block title %}{{ post.judul }} · Campus Opportunity Hub{% endblock %}
+{% block isi %}
+<a class="return" href="{{ '/blogs' if post.status == 'posted' else '/post' }}"><img src="/img/back.svg" alt=""> {{ 'Blogs' if post.status == 'posted' else 'Post' }}</a>
+{% include "isi_post.html" %}
+{% endblock %}

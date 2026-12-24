@@ -28,7 +28,7 @@ document.querySelectorAll("[data-aksi]").forEach(b => b.onclick = async () => {
   }
   if (aksi === "delete" && !confirm("Pindahkan ke Trash?")) return;
   const r = await fetch(`/api/post/${a.dataset.id}/${aksi}`, {
-    method: "POST", headers: {"Content-Type": "application/json"},
+    method: "POST", headers: {"Content-Type": "application/json", "X-CSRF-Token": document.querySelector("meta[name=csrf]").content},
     body: JSON.stringify(body)});
   r.ok ? location.reload() : alert("Gagal, coba lagi.");
 });

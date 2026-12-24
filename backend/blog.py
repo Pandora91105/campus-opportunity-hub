@@ -1,7 +1,9 @@
 import uuid
+from urllib.parse import urlsplit
+from auth import require_role
 from datetime import datetime, timezone
 import nh3
-from flask import Blueprint, abort, jsonify, render_template, request, session
+from flask import Blueprint, abort, jsonify, render_template, request, g
 from storage import baca, ubah
 
 bp = Blueprint("blog", __name__)
@@ -19,9 +21,7 @@ def sekarang():
     return datetime.now(timezone.utc).isoformat()
 
 def rekruter():
-    if session.get("role") != "rekruter":
-        abort(403)
-    return session["user_id"]
+    return require_role("rekruter")
 
 def milik(data, pid, uid):
     for p in data:
@@ -43,16 +43,33 @@ def editor(pid=None):
     post = milik(baca(FILE), pid, uid) if pid else {}
     if post.get("status") == "trash":
         abort(404)
-    return render_template("editor.html", post=post)
+    kategori = {i["category"] for i in baca("opportunities.json")} | {"Lainnya", post.get("kategori", "Magang")}
+    return render_template("editor.html", post=post, categories=sorted(kategori))
 
 @bp.post("/api/post")
 @bp.post("/api/post/<pid>")
 def simpan(pid=None):
     uid = rekruter()
-    d = request.get_json()  # menolak request yang bukan JSON
+    d = request.get_json()
+    if not isinstance(d, dict) or any(not isinstance(v, str) for v in d.values()):
+        return jsonify(error="Data formulir tidak valid."), 400
+    thumbnail = d.get("thumbnail", "").strip()
+    if thumbnail:
+        try:
+            url = urlsplit(thumbnail)
+            if url.scheme not in ("http", "https") or not url.hostname or url.username:
+                raise ValueError
+        except ValueError:
+            return jsonify(error="Gunakan URL gambar HTTP atau HTTPS."), 400
+    kategori = d.get("kategori", "Lainnya").strip() or "Lainnya"
+    minat = [m.strip() for m in d.get("minat", "").split(",") if m.strip()]
+    if len(kategori) > 50 or len(minat) > 12 or any(len(m) > 50 for m in minat):
+        return jsonify(error="Maksimal 12 minat dan 50 karakter per kategori atau minat."), 400
     aksi = d.get("aksi")
     judul = str(d.get("judul", "")).strip()
     isi = bersihkan(str(d.get("isi", "")))
+    if len(judul) > 160:
+        return jsonify(error="Judul maksimal 160 karakter."), 400
     if aksi not in ("draft", "upload"):
         abort(400)
     if aksi == "upload" and (not judul or not nh3.clean(isi, tags=set()).strip()):
@@ -67,9 +84,10 @@ def simpan(pid=None):
             p = {"id": uuid.uuid4().hex, "rekruter_id": uid}
             data.append(p)
         # setiap perubahan menyembunyikan post sampai disetujui lagi
+        p.pop("admin_id", None)
         p.update(judul=judul or "Tanpa judul", isi=isi,
                  ringkasan=str(d.get("ringkasan", ""))[:300],
-                 thumbnail=str(d.get("thumbnail", "")),
+                 thumbnail=thumbnail, kategori=kategori, minat=list(dict.fromkeys(minat)),
                  status="review" if aksi == "upload" else "draft",
                  catatan_admin="", diubah=sekarang())
         return dict(p)
@@ -86,17 +104,19 @@ def simpan(pid=None):
 def aksi_menu(pid, aksi):
     uid = rekruter()
     d = request.get_json()
+    if not isinstance(d, dict) or any(not isinstance(v, str) for v in d.values()):
+        return jsonify(error="Data formulir tidak valid."), 400
 
     def proses(data):
         p = milik(data, pid, uid)
         if aksi == "duplicate":
-            data.append({**p, "id": uuid.uuid4().hex, "status": "draft",
+            data.append({**{k: v for k, v in p.items() if k != "admin_id"}, "id": uuid.uuid4().hex, "status": "draft",
                          "judul": p["judul"] + " (salinan)",
                          "catatan_admin": "", "diubah": sekarang()})
             return
         if aksi == "rename":
             judul = str(d.get("judul", "")).strip()
-            if not judul or p["status"] == "trash":
+            if not judul or len(judul) > 160 or p["status"] == "trash":
                 abort(400)
             p.update(judul=judul, status="draft")
         elif aksi == "delete":
@@ -105,6 +125,8 @@ def aksi_menu(pid, aksi):
             p["status"] = "draft"
         else:
             abort(400)
+        p.pop("admin_id", None)
+        p["catatan_admin"] = ""
         p["diubah"] = sekarang()
 
     ubah(FILE, proses)
@@ -114,6 +136,6 @@ def aksi_menu(pid, aksi):
 def lihat(pid):
     for p in baca(FILE):
         if p["id"] == pid and (p["status"] == "posted"
-                               or p["rekruter_id"] == session.get("user_id")):
+                               or (g.user and p["rekruter_id"] == g.user["id"])):
             return render_template("lihat.html", post=p)
     abort(404)
