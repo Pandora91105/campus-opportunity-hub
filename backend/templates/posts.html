@@ -2,12 +2,12 @@
 {% block footer %}
 {% endblock %}
 {% block isi %}
-<header>
+<header class="post-heading">
   <span class="judul-halaman"> 
     <a href="/"><img src="{{ url_for('static', filename='img/back.svg') }}" height="15"></a>
     <h1>Post</h1>
   </span>
-  <a href="/post/baru"><img src="{{ url_for('static', filename='img/new.svg') }}" height="30"></a>
+  <a href="/post/baru" class="btn" aria-label="Buat lowongan">+ Buat lowongan</a>
   
 </header>
 <div id="tabs">
@@ -17,8 +17,8 @@
 </div>
 {% for p in posts %}
 <article data-id="{{ p.id }}" data-status="{{ p.status }}" data-judul="{{ p.judul }}">
-  {% if p.thumbnail %}<img src="{{ p.thumbnail }}" alt="">{% else %}<i></i>{% endif %}
-  <div><h3>{{ p.judul }}</h3><p>{{ p.ringkasan }}</p>
+  {% if p.thumbnail %}<img referrerpolicy="no-referrer" src="{{ p.thumbnail }}" alt="">{% else %}<i class="thumb-default"></i>{% endif %}
+  <div><h3><a href="/blog/{{ p.id }}">{{ p.judul }}</a></h3><p>{{ p.ringkasan }}</p>
   {% if p.status == "rejected" %}<p class="catatan">Catatan admin: {{ p.catatan_admin }}</p>{% endif %}</div>
   <span class="status {{ p.status }}">{{ "In Review" if p.status == "review" else p.status|capitalize }}</span>
   {% if p.status == "trash" %}
@@ -27,13 +27,13 @@
     <a class="edit" href="/post/{{ p.id }}/edit"><img src="{{ url_for('static', filename='img/pen.svg') }}" alt="">Edit</a>
     <details><summary aria-label="Menu">⋮</summary><div>
       <button data-aksi="duplicate">Duplicate</button>
-      <button data-aksi="copy">Copy Link</button>
+      {% if p.status == "posted" %}<button data-aksi="copy">Copy Link</button>{% endif %}
       <button data-aksi="rename">Rename</button>
       <button data-aksi="delete" class="hapus">Delete</button>
     </div></details>
   {% endif %}
 </article>
 {% endfor %}
-<p id="kosong" hidden>Belum ada post di sini.</p>
+<p id="kosong" hidden>Belum ada post di sini. <a href="/post/baru">Buat lowongan</a></p>
 <script src="{{ url_for('static', filename='posts.js') }}"></script>
 {% endblock %}

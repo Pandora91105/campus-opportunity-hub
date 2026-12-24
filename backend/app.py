@@ -1,36 +1,53 @@
 import json
-import os                                                # BARU
 from pathlib import Path
 
-from flask import Flask, jsonify, redirect, render_template, request, session   # BARU: redirect, session
+import nh3
+from flask import Flask, g, jsonify, redirect, render_template, request
 
-from blog import bp                                      # BARU
+import admin
+import auth
+import blog
+from storage import baca
 
 BASE = Path(__file__).resolve().parent
 DATA = BASE / "data" / "opportunities.json"
 
 app = Flask(__name__, static_folder=str(BASE.parent / "frontend"), static_url_path="")
-app.secret_key = os.environ.get("SECRET_KEY", "ganti-saat-deploy")   # BARU
-app.config["SESSION_COOKIE_SAMESITE"] = "Lax"            # BARU
-app.register_blueprint(bp)                               # BARU
+app.config.update(SECRET_KEY=auth.session_key(), SESSION_COOKIE_SAMESITE="Lax",
+                  MAX_CONTENT_LENGTH=2_000_000)
+app.register_blueprint(auth.bp)
+app.register_blueprint(blog.bp)
+app.register_blueprint(admin.bp)
 
 
 def load():
-    return json.loads(DATA.read_text(encoding="utf-8"))
+    items = json.loads(DATA.read_text(encoding="utf-8"))
+    published = [p for p in baca(blog.FILE) if p["status"] == "posted"]
+    published.sort(key=lambda p: p["diubah"], reverse=True)
+    # Hanya kolom publik yang boleh dikirim ke katalog.
+    return [{
+        "id": p["id"], "title": p["judul"], "category": p.get("kategori") or "Lainnya",
+        "description": p["ringkasan"] or nh3.clean(p["isi"], tags=set())[:240],
+        "interests": p.get("minat", []), "image": p.get("thumbnail", ""),
+        "status": "Dibuka", "url": "/blog/" + p["id"],
+    } for p in published] + items
 
 
 @app.get("/")
 def home():
-    return app.send_static_file("index.html")
+    return render_template("index.html")
 
 
-# BARU: login sementara, hapus setelah login asli sudah ada
-@app.get("/login-tes")
-def login_tes():
-    if not app.debug:
-        return "", 404
-    session.update(user_id="rekruter-tes", role="rekruter")
-    return redirect("/post")
+@app.get("/account")
+def account():
+    if not g.user:
+        return redirect("/login")
+    return render_template("account.html")
+
+
+@app.get("/index.html")
+def index():
+    return redirect("/")
 
 
 @app.get("/api/categories")
@@ -41,7 +58,6 @@ def categories():
 @app.get("/api/opportunities")
 def opportunities():
     q = request.args.get("q", "").strip().lower()
-    # category = tab, type & interest = checkbox (boleh lebih dari satu)
     category = request.args.get("category", "")
     types = set(request.args.getlist("type"))
     interests = set(request.args.getlist("interest"))
@@ -62,16 +78,16 @@ def interests():
 
 @app.get("/blogs")
 def blogs():
-    return render_template("blogs.html")
+    return render_template("blogs.html", categories=sorted({i["category"] for i in load()}))
 
 
-@app.get("/api/opportunities/<int:item_id>")
+@app.get("/api/opportunities/<item_id>")
 def opportunity(item_id):
     for item in load():
-        if item["id"] == item_id:
+        if str(item["id"]) == item_id:
             return jsonify(item)
     return jsonify({"error": "Peluang tidak ditemukan"}), 404
 
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run()

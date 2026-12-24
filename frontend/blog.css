@@ -25,7 +25,7 @@ details div button { background: none; text-align: left; }
 .ProseMirror { min-height: 300px; outline: none; }
 #blok { margin-top: 16px; }
 #setting { display: grid; gap: 8px; } label { display: grid; gap: 4px; }
-footer { background-image: url("img/footer-cappo.png"); }
+
 nav { display: flex; align-items: center; justify-content: space-between; }
 nav > a, nav > span, .nav-ikon { display: flex; align-items: center; }
 .nav-ikon { gap: 24px; }

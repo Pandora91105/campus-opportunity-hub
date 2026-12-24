@@ -7,5 +7,6 @@ venv/
 *.zip
 *.lock
 *.tmp
-backend/data/lowongan.json
-backend/data/notifikasi.json
+backend/data/*.json
+!backend/data/opportunities.json
+backend/data/.session-key

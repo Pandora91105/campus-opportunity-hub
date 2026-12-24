@@ -1,0 +1,29 @@
+<nav class="hub-nav" aria-label="Navigasi utama">
+  <a href="/" class="mark"><img src="/img/hippo_logo.svg" alt="Campus Opportunity Hub"></a>
+  <span class="links">
+    <a href="/" class="{{ 'active' if request.path == '/' }}">Home</a>
+    <a href="/blogs" class="{{ 'active' if request.path == '/blogs' }}">Blogs</a>
+    <a href="/#about">About</a>
+  </span>
+  {% if g.user %}
+  <div class="actions">
+    {% if g.user.role == "admin" %}
+    <a href="{{ url_for('admin.daftar',status='review') }}" aria-label="Menunggu validasi"><img src="/img/bell.svg" alt=""></a>
+    {% endif %}
+    <details class="account">
+      <summary aria-label="Menu akun">
+        <img src="/img/user_profile.svg" alt="" class="profile"><img src="/img/menu.svg" alt="" class="bars">
+      </summary>
+      <div>
+        <a href="/account">My Account</a>
+        {% if g.user.role == "rekruter" %}<a href="/post">Post</a>
+        {% elif g.user.role == "admin" %}<a href="{{ url_for('admin.daftar') }}">Validation Request</a>
+        {% endif %}
+        <form action="/logout" method="post"><input type="hidden" name="csrf" value="{{ csrf_token() }}"><button>Log Out</button></form>
+      </div>
+    </details>
+  </div>
+  {% else %}
+  <div class="actions"><a href="/login">Sign In</a><a href="/register" class="sign-up">Sign Up</a></div>
+  {% endif %}
+</nav>
