@@ -62,3 +62,7 @@ footer {
 .footer-kolom a:hover { text-decoration: underline; }
 .footer-besar { display: block; width: 100%; height: auto; }
 .footer .background-image { position: absolute; top: 0; left: 0; width: 75%; object-fit: cover; z-index: -1; }
+header .judul-halaman img,
+header > a img {
+  filter: brightness(0) invert(1);
+}
