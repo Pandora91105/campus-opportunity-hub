@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block footer %}
+{% endblock %}
+{% block isi %}
+<header>
+  <span class="judul-halaman"> 
+    <a href="/"><img src="{{ url_for('static', filename='img/back.svg') }}" height="15"></a>
+    <h1>Post</h1>
+  </span>
+  <a href="/post/baru"><img src="{{ url_for('static', filename='img/new.svg') }}" height="30"></a>
+  
+</header>
+<div id="tabs">
+{% for k, v in [("all","All"),("draft","Draft"),("review","In Review"),("posted","Posted"),("rejected","Rejected"),("trash","Trash")] %}
+<button data-tab="{{ k }}">{{ v }}</button>
+{% endfor %}
+</div>
+{% for p in posts %}
+<article data-id="{{ p.id }}" data-status="{{ p.status }}" data-judul="{{ p.judul }}">
+  {% if p.thumbnail %}<img src="{{ p.thumbnail }}" alt="">{% else %}<i></i>{% endif %}
+  <div><h3>{{ p.judul }}</h3><p>{{ p.ringkasan }}</p>
+  {% if p.status == "rejected" %}<p class="catatan">Catatan admin: {{ p.catatan_admin }}</p>{% endif %}</div>
+  <span class="status {{ p.status }}">{{ "In Review" if p.status == "review" else p.status|capitalize }}</span>
+  {% if p.status == "trash" %}
+    <button data-aksi="restore">Pulihkan</button>
+  {% else %}
+    <a class="edit" href="/post/{{ p.id }}/edit"><img src="{{ url_for('static', filename='img/pen.svg') }}" alt="">Edit</a>
+    <details><summary aria-label="Menu">⋮</summary><div>
+      <button data-aksi="duplicate">Duplicate</button>
+      <button data-aksi="copy">Copy Link</button>
+      <button data-aksi="rename">Rename</button>
+      <button data-aksi="delete" class="hapus">Delete</button>
+    </div></details>
+  {% endif %}
+</article>
+{% endfor %}
+<p id="kosong" hidden>Belum ada post di sini.</p>
+<script src="{{ url_for('static', filename='posts.js') }}"></script>
+{% endblock %}

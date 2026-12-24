@@ -1,12 +1,18 @@
 import json
+import os                                                # BARU
 from pathlib import Path
 
-from flask import Flask, jsonify, request
+from flask import Flask, jsonify, redirect, request, session   # BARU: redirect, session
+
+from blog import bp                                      # BARU
 
 BASE = Path(__file__).resolve().parent
 DATA = BASE / "data" / "opportunities.json"
 
 app = Flask(__name__, static_folder=str(BASE.parent / "frontend"), static_url_path="")
+app.secret_key = os.environ.get("SECRET_KEY", "ganti-saat-deploy")   # BARU
+app.config["SESSION_COOKIE_SAMESITE"] = "Lax"            # BARU
+app.register_blueprint(bp)                               # BARU
 
 
 def load():
@@ -16,6 +22,15 @@ def load():
 @app.get("/")
 def home():
     return app.send_static_file("index.html")
+
+
+# BARU: login sementara, hapus setelah login asli sudah ada
+@app.get("/login-tes")
+def login_tes():
+    if not app.debug:
+        return "", 404
+    session.update(user_id="rekruter-tes", role="rekruter")
+    return redirect("/post")
 
 
 @app.get("/api/categories")

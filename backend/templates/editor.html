@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block isi %}
+<div id="toolbar">
+  <span class="judul-halaman"> 
+    <a href="/post"><img src="{{ url_for('static', filename='img/back.svg') }}" height="15"></a>
+  </span>
+  <select id="font" aria-label="Font"><option>Geist</option><option>Georgia</option><option>Arial</option></select>
+  <select id="size" aria-label="Ukuran">{% for s in [14,16,18,24,32] %}<option {{ "selected" if s == 16 }}>{{ s }}</option>{% endfor %}</select>
+  <button data-align="left" title="Rata kiri"><img src="{{ url_for('static', filename='img/kiri.svg') }}" alt="Rata kiri"></button>
+  <button data-align="right" title="Rata kanan"><img src="{{ url_for('static', filename='img/kanan.svg') }}" alt="Rata kanan"></button>
+  <button data-align="center" title="Rata tengah"><img src="{{ url_for('static', filename='img/tengah.svg') }}" alt="Rata tengah"></button>
+  <button data-align="justify" title="Rata dua sisi"><img src="{{ url_for('static', filename='img/rata.svg') }}" alt="Rata dua sisi"></button>
+  <button data-cmd="toggleBold"><b>B</b></button>
+  <button data-cmd="toggleItalic"><i>I</i></button>
+  <button data-cmd="toggleUnderline"><u>U</u></button>
+  <input type="color" id="warna" aria-label="Warna teks">
+  <button class="btn" data-simpan="upload">{{ "Update" if post.id else "Upload" }}</button>
+  <button data-simpan="draft">Draft</button>
+  <button id="bukaSetting">Page Settings</button>
+</div>
+<fieldset id="setting" hidden>
+  <label>Ringkasan <textarea id="ringkasan" maxlength="300">{{ post.ringkasan }}</textarea></label>
+  <label>URL thumbnail <input id="thumbnail" type="url" value="{{ post.thumbnail }}"></label>
+</fieldset>
+<div id="kertas">
+  <input id="judul" placeholder="Header Here" value="{{ post.judul }}">
+  <div id="editor"></div>
+  <select id="blok" aria-label="Tambah blok">
+    <option value="">+ Choose a Block</option><option value="h2">Heading</option>
+    <option value="ul">Bullet list</option><option value="ol">Numbered list</option>
+    <option value="hr">Garis pemisah</option>
+  </select>
+</div>
+<p id="pesan" role="status"></p>
+<script>window.POST = {{ {"id": post.id or "", "isi": post.isi or ""}|tojson }};</script>
+<script type="module" src="{{ url_for('static', filename='editor.js') }}"></script>
+{% endblock %}
+
