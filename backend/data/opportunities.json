@@ -1,44 +1,127 @@
 [
   {
     "id": 1,
-    "title": "Volunteer Mengajar",
-    "category": "Volunteer",
-    "description": "Mendampingi belajar anak di sekitar kampus.",
+    "title": "Panitia Trending",
+    "category": "Organisasi",
+    "interests": [
+      "Design",
+      "Marketing"
+    ],
+    "description": "Data contoh: informasi Panitia Trending.",
     "status": "Dibuka"
   },
   {
     "id": 2,
-    "title": "Panitia Seminar Teknologi",
-    "category": "Kepanitiaan",
-    "description": "Divisi acara, publikasi, dan logistik.",
+    "title": "PMW Seminar",
+    "category": "Seminar",
+    "interests": [
+      "Marketing"
+    ],
+    "description": "Data contoh: informasi PMW Seminar.",
     "status": "Dibuka"
   },
   {
     "id": 3,
-    "title": "Asisten Laboratorium",
-    "category": "Laboratorium",
-    "description": "Membantu praktikum dan riset laboratorium.",
-    "status": "Ditutup"
+    "title": "Seminar Nasional",
+    "category": "Seminar",
+    "interests": [
+      "Teaching"
+    ],
+    "description": "Data contoh: informasi Seminar Nasional.",
+    "status": "Dibuka"
   },
   {
     "id": 4,
-    "title": "Anggota Baru UKM Fotografi",
-    "category": "UKM dan organisasi",
-    "description": "Belajar fotografi dan dokumentasi acara.",
+    "title": "Magang Publikasi FEB",
+    "category": "Magang",
+    "interests": [
+      "Design",
+      "Marketing"
+    ],
+    "description": "Data contoh: informasi Magang Publikasi FEB.",
     "status": "Dibuka"
   },
   {
     "id": 5,
-    "title": "Magang Unit Kampus",
-    "category": "Magang",
-    "description": "Pengalaman kerja di unit internal kampus.",
+    "title": "Open Recruitment Pengurus UKM Syamsul Ulum",
+    "category": "UKM",
+    "interests": [
+      "Teaching"
+    ],
+    "description": "Data contoh: informasi Open Recruitment Pengurus UKM Syamsul Ulum.",
     "status": "Dibuka"
   },
   {
     "id": 6,
-    "title": "Seminar Karier",
-    "category": "Pelatihan dan seminar",
-    "description": "Persiapan CV dan wawancara kerja.",
+    "title": "Volunteer Career Fair 2026",
+    "category": "Volunteer",
+    "interests": [
+      "Marketing"
+    ],
+    "description": "Data contoh: informasi Volunteer Career Fair 2026.",
+    "status": "Dibuka"
+  },
+  {
+    "id": 7,
+    "title": "Webinar Scroll, Share, Connect",
+    "category": "Seminar",
+    "interests": [
+      "Marketing"
+    ],
+    "description": "Data contoh: informasi Webinar Scroll, Share, Connect.",
+    "status": "Dibuka"
+  },
+  {
+    "id": 8,
+    "title": "Magang Internal Riset Machine Learning",
+    "category": "Magang",
+    "interests": [
+      "Data Science",
+      "Software Engineering"
+    ],
+    "description": "Data contoh: informasi Magang Internal Riset Machine Learning.",
+    "status": "Dibuka"
+  },
+  {
+    "id": 9,
+    "title": "ScholarsToday Paid Internship",
+    "category": "Magang",
+    "interests": [
+      "Marketing",
+      "UI/UX"
+    ],
+    "description": "Data contoh: informasi ScholarsToday Paid Internship.",
+    "status": "Dibuka"
+  },
+  {
+    "id": 10,
+    "title": "Magang Program Beasiswa",
+    "category": "Magang",
+    "interests": [
+      "Teaching"
+    ],
+    "description": "Data contoh: informasi Magang Program Beasiswa.",
+    "status": "Dibuka"
+  },
+  {
+    "id": 11,
+    "title": "Open Recruitment UKM Kebencanaan",
+    "category": "UKM",
+    "interests": [
+      "Teaching"
+    ],
+    "description": "Data contoh: informasi Open Recruitment UKM Kebencanaan.",
+    "status": "Dibuka"
+  },
+  {
+    "id": 12,
+    "title": "Talk Show: Next Level Engineering",
+    "category": "Seminar",
+    "interests": [
+      "Manufacturing",
+      "Software Engineering"
+    ],
+    "description": "Data contoh: informasi Talk Show: Next Level Engineering.",
     "status": "Dibuka"
   }
 ]
