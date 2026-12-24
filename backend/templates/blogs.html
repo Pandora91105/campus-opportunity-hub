@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block isi %}
+<link rel="stylesheet" href="{{ url_for('static', filename='filter.css') }}">
+<div id="tabs">
+  <button class="aktif" data-category="">Semua</button>
+  {% for k in ["Magang","Organisasi","UKM","Volunteer","Seminar"] %}<button data-category="{{ k }}">{{ k }}</button>{% endfor %}
+</div>
+<div class="filter">
+  <button id="buka" aria-expanded="false" aria-controls="panel">
+    <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 4h18l-7 8v7l-4-2v-5z" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+    Filter <span id="jumlah"></span>
+  </button>
+  <div id="panel" hidden>
+    <div class="atas">
+      <button class="aktif" data-panel="interest">Interest</button>
+      <button data-panel="type">Type</button>
+      <button id="tombolCari" aria-label="Cari pilihan">🔍</button>
+    </div>
+    <input id="cari" type="search" placeholder="Cari pilihan" aria-label="Cari pilihan" hidden>
+    <div id="interest" class="pilihan"></div>
+    <div id="type" class="pilihan" hidden></div>
+    <button id="hapusFilter">Hapus filter</button>
+  </div>
+</div>
+<p id="pesan" role="status">Memuat data...</p>
+<div id="daftar" class="grid"></div>
+<script src="{{ url_for('static', filename='filter.js') }}"></script>
+{% endblock %}

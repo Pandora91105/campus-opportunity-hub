@@ -1,0 +1,35 @@
+.filter { position: relative; display: flex; justify-content: flex-end; margin: 16px 0; }
+#buka { display: flex; align-items: center; gap: 6px; background: none; }
+#panel { position: absolute; top: 100%; right: 0; z-index: 2; width: min(300px, 90vw); padding: 12px; background: #fff; border: 1px solid #ddd; border-radius: 16px; box-shadow: 0 8px 24px #0002; }
+.atas { display: flex; gap: 8px; margin-bottom: 8px; }
+.atas button { background: none; }
+.atas .aktif { background: var(--hijau); color: #fff; }
+#tombolCari { margin-left: auto; }
+#cari { width: 100%; min-width: 0; margin-bottom: 8px; }
+.pilihan { max-height: 220px; overflow-y: auto; border: 1px solid #ddd; border-radius: 12px; padding: 8px 12px; }
+.pilihan label { display: flex; align-items: center; gap: 10px; padding: 4px 0; }
+.pilihan input { flex: none; min-width: 0; width: 18px; height: 18px; accent-color: var(--hijau); }
+#hapusFilter { margin-top: 8px; }
+
+#daftar { grid-template-columns: repeat(3, 1fr); gap: 40px 32px; }
+.kartu h2 { font-size: 18px; margin: 16px 4px 8px; }
+.kartu p { margin: 0 4px; color: #666; line-height: 1.5; }
+.gambar { position: relative; aspect-ratio: 4 / 3; border-radius: 28px; background: var(--hijau) center / cover; }
+.lekuk { position: absolute; right: 0; bottom: 0; width: 76px; height: 76px; background: #fff; border-top-left-radius: 38px; }
+.lekuk::before, .lekuk::after { content: ""; position: absolute; width: 28px; height: 28px; background: radial-gradient(circle at 0 0, transparent 27.5px, #fff 28px); }
+.lekuk::before { right: 0; bottom: 100%; }
+.lekuk::after { right: 100%; bottom: 0; }
+.panah { position: absolute; right: 0; bottom: 0; width: 64px; height: 64px; border-radius: 50%; background: #ccc; display: grid; place-items: center; font-size: 24px; }
+@media (max-width: 900px) { #daftar { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { #daftar { grid-template-columns: 1fr; } }
+.panah { background: #D9D9D9; color: #000; }
+.kartu:hover .panah { background: #1F4D3A; color: #FAF7EF; }
+
+footer {
+  background-size: 100% min(45vw, 540px), min(100%, 1200px) auto;
+  padding-bottom: min(15vw, 180px);
+}
+
+
+body { display: flex; flex-direction: column; min-height: 100vh; }
+main { box-sizing: border-box; width: 100%; flex: 1 0 auto; }

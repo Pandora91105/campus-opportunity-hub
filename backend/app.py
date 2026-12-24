@@ -2,7 +2,7 @@ import json
 import os                                                # BARU
 from pathlib import Path
 
-from flask import Flask, jsonify, redirect, request, session   # BARU: redirect, session
+from flask import Flask, jsonify, redirect, render_template, request, session   # BARU: redirect, session
 
 from blog import bp                                      # BARU
 
@@ -41,13 +41,28 @@ def categories():
 @app.get("/api/opportunities")
 def opportunities():
     q = request.args.get("q", "").strip().lower()
+    # category = tab, type & interest = checkbox (boleh lebih dari satu)
     category = request.args.get("category", "")
+    types = set(request.args.getlist("type"))
+    interests = set(request.args.getlist("interest"))
     items = [
         item for item in load()
         if q in (item["title"] + " " + item["description"]).lower()
         and (not category or item["category"] == category)
+        and (not types or item["category"] in types)
+        and (not interests or interests & set(item.get("interests", [])))
     ]
     return jsonify(items)
+
+
+@app.get("/api/interests")
+def interests():
+    return jsonify(sorted({name for item in load() for name in item.get("interests", [])}))
+
+
+@app.get("/blogs")
+def blogs():
+    return render_template("blogs.html")
 
 
 @app.get("/api/opportunities/<int:item_id>")
