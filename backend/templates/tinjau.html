@@ -22,8 +22,20 @@
     {% elif post.status == "rejected" %}
     <h2>Alasan penolakan</h2><p class="catatan">{{ post.catatan_admin }}</p>
     {% else %}
-    <a href="/blog/{{ post.id }}">Lihat publikasi</a>
-    {% endif %}
+<a href="/blog/{{ post.id }}">Lihat publikasi</a>
+
+<form method="post"
+      action="{{ url_for('admin.hapus_lowongan', pid=post.id) }}"
+      onsubmit="return confirm('Apakah Anda yakin ingin menghapus lowongan ini?');">
+
+  <input type="hidden" name="csrf" value="{{ csrf_token() }}">
+  <input type="hidden" name="versi" value="{{ post.diubah }}">
+
+  <button type="submit" class="reject">
+    Delete
+  </button>
+</form>
+{% endif %}
   </section>
 </div>
 {% endblock %}
