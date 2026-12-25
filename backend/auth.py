@@ -2,6 +2,7 @@ import os
 import re
 import secrets
 import uuid
+import json
 from pathlib import Path
 
 import click
@@ -13,6 +14,26 @@ import storage
 
 bp = Blueprint("auth", __name__)
 USERS = "akun.json"
+
+SEED = Path(__file__).with_name("akun_awal.json")
+
+
+def seed_accounts():
+    if not SEED.exists():
+        return
+    seed = json.loads(SEED.read_text(encoding="utf-8"))
+
+    def insert(users):
+        for akun in seed:
+            if not any(u["email"] == akun["email"] or
+                       u["username"].casefold() == akun["username"].casefold()
+                       for u in users):
+                users.append(akun)
+
+    storage.ubah(USERS, insert)
+
+
+bp.record_once(lambda state: seed_accounts())
 
 
 def session_key():

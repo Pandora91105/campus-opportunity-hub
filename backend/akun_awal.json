@@ -1,0 +1,30 @@
+[
+  {
+    "id": "a234d8061c924260bf4a67280f7e985b",
+    "username": "admin",
+    "email": "admin@cappo.test",
+    "role": "admin",
+    "password_hash": "scrypt:32768:8:1$D6jUiadj4J7wvGGO$94c3243ff5b51cc879416ca41b03375873c56081cc73b85027d366276353a8f4d9d3573c18e5f99563d26d747e8b1007d10d731e46d3ad2935b1df84b11d00ae"
+  },
+  {
+    "id": "594951c1e8234253a2c81639e4f4d491",
+    "username": "rekruter1",
+    "email": "rekruter1@cappo.test",
+    "role": "rekruter",
+    "password_hash": "scrypt:32768:8:1$5Tb3BxD2v5wMR6PY$498f0b822660b5569d5a7913215477a7bca0f9e5cb80c529b74acc163f90946604822e4426498de8dace56a3e4f87ebda4aca477883935e47ea560e3d4c15b87"
+  },
+  {
+    "id": "fc69a219488d4be9ace3c545013abdd0",
+    "username": "mahasiswa1",
+    "email": "mahasiswa1@cappo.test",
+    "role": "mahasiswa",
+    "password_hash": "scrypt:32768:8:1$3Srzq0aRWd2EJVbc$438e5dc0bf5f3f1cdba81067a2778139696848f4b1591225c13d255222bd633b60909e7a1f38acc9941a248e1fcc5e6ed2548e9dfbb0063ac571fcef081cfedc"
+  },
+  {
+    "id": "032d8cb16d51424da15746c6f85d2ae2",
+    "username": "mahasiswa2",
+    "email": "mahasiswa2@cappo.test",
+    "role": "mahasiswa",
+    "password_hash": "scrypt:32768:8:1$a5U7ZO29mxyXKTj8$9d9d7efa4285d8edf4f06ceb9383d35f8efe35535cfc65484339bfd03b52084464cbc794e1abeb821f1a9059aabbb7b1076d0d4a9b502b027dbd6aaeaced2907"
+  }
+]
