@@ -7,10 +7,11 @@ from flask import Flask, g, jsonify, redirect, render_template, request
 import admin
 import auth
 import blog
-from storage import baca
+from storage import baca, ubah
 
 BASE = Path(__file__).resolve().parent
 DATA = BASE / "data" / "opportunities.json"
+SAVED_FILE = "saved.json"
 
 app = Flask(__name__, static_folder=str(BASE.parent / "frontend"), static_url_path="")
 app.config.update(SECRET_KEY=auth.session_key(), SESSION_COOKIE_SAMESITE="Lax",
@@ -88,6 +89,67 @@ def opportunity(item_id):
             return jsonify(item)
     return jsonify({"error": "Peluang tidak ditemukan"}), 404
 
+@app.post("/api/saved/<item_id>")
+def save_opportunity(item_id):
+    uid = auth.require_role("mahasiswa")
+
+    item = next(
+        (i for i in load() if str(i["id"]) == item_id),
+        None
+    )
+
+    if not item:
+        return jsonify(error="Lowongan tidak ditemukan."), 404
+
+    def proses(data):
+        if any(
+            s["user_id"] == uid
+            and s["opportunity_id"] == item_id
+            for s in data
+        ):
+            return False
+
+        data.append({
+            "user_id": uid,
+            "opportunity_id": item_id
+        })
+        return True
+
+    berhasil = ubah(SAVED_FILE, proses)
+
+    if not berhasil:
+        return jsonify(
+            message="Lowongan sudah tersimpan.",
+            saved=True
+        )
+
+    return jsonify(
+        message="Lowongan berhasil disimpan.",
+        saved=True
+    ), 201
+
+
+@app.get("/api/saved")
+def saved_opportunities():
+    uid = auth.require_role("mahasiswa")
+
+    saved_ids = {
+        s["opportunity_id"]
+        for s in baca(SAVED_FILE)
+        if s["user_id"] == uid
+    }
+
+    items = [
+        item for item in load()
+        if str(item["id"]) in saved_ids
+    ]
+
+    return jsonify(items)
+
+@app.get("/saved")
+def saved_page():
+    auth.require_role("mahasiswa")
+    return render_template("saved.html")
 
 if __name__ == "__main__":
     app.run()

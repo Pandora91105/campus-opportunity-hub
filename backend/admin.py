@@ -66,3 +66,37 @@ def putuskan(pid):
     else:
         flash("Lowongan ditolak. Rekruter dapat melihat alasannya di halaman Post.")
     return redirect(url_for(".daftar"), 303)
+
+@bp.post("/validasi/<pid>/delete")
+def hapus_lowongan(pid):
+    def proses(data):
+        post = next(
+            (p for p in data if p["id"] == pid),
+            None
+        )
+
+        if not post:
+            abort(404)
+
+        if post["status"] != "posted":
+            abort(400)
+
+        if request.form.get("versi") != post["diubah"]:
+            return False
+
+        post["status"] = "trash"
+        post["diubah"] = sekarang()
+        post.pop("admin_id", None)
+        post["catatan_admin"] = ""
+
+        return True
+
+    if ubah(FILE, proses):
+        flash("Lowongan berhasil dihapus.")
+    else:
+        flash(
+            "Lowongan sudah berubah. Periksa kembali.",
+            "error"
+        )
+
+    return redirect(url_for(".daftar"), 303)

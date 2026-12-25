@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Saved Event · Campus Opportunity Hub{% endblock %}
+
+{% block isi %}
+<link rel="stylesheet" href="{{ url_for('static', filename='saved.css') }}">
+<header class="post-heading">
+  <span class="judul-halaman">
+    <a href="/">
+      <img src="/img/back.svg" height="15" alt="Kembali">
+    </a>
+    <h1>Saved Event</h1>
+  </span>
+</header>
+
+<p id="saved-message" role="status">Memuat lowongan...</p>
+<div id="saved-list"></div>
+
+<script src="{{ url_for('static', filename='saved-list.js') }}"></script>
+{% endblock %}
