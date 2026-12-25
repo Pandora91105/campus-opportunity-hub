@@ -3,4 +3,13 @@
 {% block isi %}
 <a class="return" href="{{ '/blogs' if post.status == 'posted' else '/post' }}"><img src="/img/back.svg" alt=""> {{ 'Blogs' if post.status == 'posted' else 'Post' }}</a>
 {% include "isi_post.html" %}
+{% if g.user and g.user.role == "mahasiswa" and post.status == "posted" %}
+<div class="save-action">
+  <button type="button" class="btn" data-save-id="{{ post.id }}">
+    Simpan Lowongan
+  </button>
+  <p id="save-message" role="status"></p>
+</div>
+<script src="{{ url_for('static', filename='saved.js') }}"></script>
+{% endif %}
 {% endblock %}
