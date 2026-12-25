@@ -111,4 +111,8 @@ document.querySelectorAll("[data-category]").forEach(b => {
 getJSON("/api/interests")
   .then((names) => names.forEach((name) => checkbox("interest", name)))
   .catch(console.error);
-muat();
+// tombol "Lihat semua kegiatan" di Home membuka tab yang sesuai
+const awal = new URLSearchParams(location.search).get("category");
+const tab = [...document.querySelectorAll("[data-category]")].find((b) => b.dataset.category === awal);
+if (tab) tab.click();
+else muat();

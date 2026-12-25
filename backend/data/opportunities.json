@@ -1,5 +1,66 @@
 [
   {
+    "id": 13,
+    "title": "Open Recruitment Volunteer DCYGE",
+    "category": "Volunteer",
+    "interests": [
+      "Teaching"
+    ],
+    "description": "Relawan kegiatan pelestarian lingkungan dan pengembangan kepemimpinan.",
+    "status": "Dibuka"
+  },
+  {
+    "id": 14,
+    "title": "Open Recruitment Volunteer IAT Mengajar",
+    "category": "Volunteer",
+    "interests": [
+      "Teaching"
+    ],
+    "description": "Relawan pengajar untuk mendampingi anak-anak belajar.",
+    "status": "Dibuka"
+  },
+  {
+    "id": 15,
+    "title": "Open Volunteer EduXplore #6",
+    "category": "Volunteer",
+    "interests": [
+      "Teaching"
+    ],
+    "description": "Relawan pendidikan dan pengabdian masyarakat di Desa Silangjana, Bali Utara.",
+    "status": "Dibuka"
+  },
+  {
+    "id": 16,
+    "title": "International Youth Connection Batch 4",
+    "category": "Seminar",
+    "interests": [
+      "Marketing"
+    ],
+    "description": "Program internasional di Malaysia dan Singapura.",
+    "status": "Dibuka"
+  },
+  {
+    "id": 12,
+    "title": "Talk Show: Next Level Engineering",
+    "category": "Seminar",
+    "interests": [
+      "Manufacturing",
+      "Software Engineering"
+    ],
+    "description": "Peluang beasiswa S2 melalui LPDP dan persiapan studi lanjut.",
+    "status": "Dibuka"
+  },
+  {
+    "id": 17,
+    "title": "Future Career Festival 2025",
+    "category": "Seminar",
+    "interests": [
+      "Marketing"
+    ],
+    "description": "Seminar pengembangan karier dan persiapan dunia kerja.",
+    "status": "Dibuka"
+  },
+  {
     "id": 1,
     "title": "Panitia Trending",
     "category": "Organisasi",
@@ -111,17 +172,6 @@
       "Teaching"
     ],
     "description": "Data contoh: informasi Open Recruitment UKM Kebencanaan.",
-    "status": "Dibuka"
-  },
-  {
-    "id": 12,
-    "title": "Talk Show: Next Level Engineering",
-    "category": "Seminar",
-    "interests": [
-      "Manufacturing",
-      "Software Engineering"
-    ],
-    "description": "Data contoh: informasi Talk Show: Next Level Engineering.",
     "status": "Dibuka"
   }
 ]

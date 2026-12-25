@@ -1,32 +1,33 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Campus Opportunity Hub</title>
-  <link rel="stylesheet" href="/style.css">
-  <link rel="stylesheet" href="/nav.css">
-  <script defer src="/menu.js"></script>
-</head>
-<body>
-  {% include "nav.html" %}
-  <header>
-    <p class="brand">Campus Opportunity Hub</p>
-    <h1>Temukan kesempatanmu di kampus</h1>
-    <p>Cari magang, organisasi, UKM, seminar, dan kegiatan relawan.</p>
-  </header>
-  <main>
-    <div class="filters">
-      <input id="search" type="search" placeholder="Cari peluang" aria-label="Cari peluang">
-      <select id="category" aria-label="Kategori"><option value="">Semua kategori</option></select>
+{% extends "base.html" %}
+{% block isi %}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&display=swap">
+<link rel="stylesheet" href="/filter.css">
+<link rel="stylesheet" href="/home.css">
+<section class="hero">
+  <div class="merek">
+    <img src="/img/hippo_logo.svg" alt="">
+    <div>
+      <p class="nama">CAPPO</p>
+      <h1>Campus Opportunity Hub</h1>
     </div>
-    <p id="message" role="status">Memuat data...</p>
-    <div id="list" class="grid"></div>
-    <section id="about">
-      <h2>About Campus Opportunity Hub</h2>
-      <p>Mahasiswa Telkom University dapat mencari peluang sesuai minat. Rekruter bisa mengirim lowongan untuk ditinjau admin sebelum tayang.</p>
-    </section>
-  </main>
-  <script src="app.js"></script>
-</body>
-</html>
+  </div>
+  {% if not g.user %}
+  <div class="aksi">
+    <a class="daftar" href="/register">Sign Up Now</a>
+    <a class="masuk" href="/login">Log In</a>
+  </div>
+  {% endif %}
+</section>
+{% for judul, kategori in [("Volunteers", "Volunteer"), ("Seminars", "Seminar")] %}
+<section class="bagian" data-kategori="{{ kategori }}">
+  <h2>{{ judul }}</h2>
+  <div class="tiga" aria-live="polite">Memuat data...</div>
+  <a class="semua" href="/blogs?category={{ kategori }}">Lihat semua kegiatan →</a>
+</section>
+{% endfor %}
+<section id="about">
+  <h2>About</h2>
+  <p>Mahasiswa Telkom University dapat mencari peluang sesuai minat. Rekruter bisa mengirim lowongan untuk ditinjau admin sebelum tayang.</p>
+</section>
+<script src="/home.js"></script>
+{% endblock %}
