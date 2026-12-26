@@ -6,8 +6,9 @@
     "interests": [
       "Teaching"
     ],
-    "description": "Relawan kegiatan pelestarian lingkungan dan pengembangan kepemimpinan.",
-    "status": "Dibuka"
+    "description": "Kesempatan menjadi relawan dalam kegiatan pelestarian lingkungan, mengembangkan kemampuan kepemimpinan, dan berkontribusi positif bagi masyarakat.",
+    "status": "Dibuka",
+    "image": "img/poster/dcyge.jpg"
   },
   {
     "id": 14,
@@ -16,8 +17,9 @@
     "interests": [
       "Teaching"
     ],
-    "description": "Relawan pengajar untuk mendampingi anak-anak belajar.",
-    "status": "Dibuka"
+    "description": "Kesempatan menjadi relawan pengajar untuk mendampingi anak-anak dalam belajar, berbagi ilmu, dan berkontribusi dalam kegiatan sosial pendidikan.",
+    "status": "Dibuka",
+    "image": "img/poster/iat-mengajar.jpg"
   },
   {
     "id": 15,
@@ -26,8 +28,9 @@
     "interests": [
       "Teaching"
     ],
-    "description": "Relawan pendidikan dan pengabdian masyarakat di Desa Silangjana, Bali Utara.",
-    "status": "Dibuka"
+    "description": "Kesempatan menjadi relawan pendidikan dan pengabdian masyarakat di Desa Silangjana, Bali Utara, sekaligus mengembangkan pengalaman sosial dan keterampilan kerja sama.",
+    "status": "Dibuka",
+    "image": "img/poster/eduxplore.jpg"
   },
   {
     "id": 16,
@@ -36,8 +39,9 @@
     "interests": [
       "Marketing"
     ],
-    "description": "Program internasional di Malaysia dan Singapura.",
-    "status": "Dibuka"
+    "description": "Program internasional di Malaysia dan Singapura untuk mengembangkan wawasan global, kemampuan kepemimpinan, dan memperluas jaringan antarnegara.",
+    "status": "Dibuka",
+    "image": "img/poster/youth-connection.jpg"
   },
   {
     "id": 12,
@@ -47,8 +51,9 @@
       "Manufacturing",
       "Software Engineering"
     ],
-    "description": "Peluang beasiswa S2 melalui LPDP dan persiapan studi lanjut.",
-    "status": "Dibuka"
+    "description": "Seminar mengenai peluang beasiswa S2 melalui jalur LPDP serta persiapan untuk melanjutkan pendidikan ke jenjang yang lebih tinggi.",
+    "status": "Dibuka",
+    "image": "img/poster/talkshow.jpg"
   },
   {
     "id": 17,
@@ -57,8 +62,9 @@
     "interests": [
       "Marketing"
     ],
-    "description": "Seminar pengembangan karier dan persiapan dunia kerja.",
-    "status": "Dibuka"
+    "description": "Seminar pengembangan karier untuk menambah wawasan dunia kerja, mengenali potensi diri, dan mempersiapkan masa depan profesional.",
+    "status": "Dibuka",
+    "image": "img/poster/career-festival.jpg"
   },
   {
     "id": 1,
@@ -68,8 +74,9 @@
       "Design",
       "Marketing"
     ],
-    "description": "Data contoh: informasi Panitia Trending.",
-    "status": "Dibuka"
+    "description": "Kesempatan bergabung dalam kepanitiaan untuk mengembangkan kemampuan organisasi, komunikasi, dan kerja sama tim.",
+    "status": "Dibuka",
+    "image": "img/poster/panitia.jpg"
   },
   {
     "id": 2,
@@ -78,8 +85,9 @@
     "interests": [
       "Marketing"
     ],
-    "description": "Data contoh: informasi PMW Seminar.",
-    "status": "Dibuka"
+    "description": "Seminar Program Mahasiswa Wirausaha untuk mengenal dunia bisnis dan mengembangkan ide kewirausahaan mahasiswa.",
+    "status": "Dibuka",
+    "image": "img/poster/pmw.jpg"
   },
   {
     "id": 3,
@@ -88,8 +96,9 @@
     "interests": [
       "Teaching"
     ],
-    "description": "Data contoh: informasi Seminar Nasional.",
-    "status": "Dibuka"
+    "description": "Kegiatan seminar bersama narasumber untuk menambah wawasan serta mengembangkan potensi dan keterampilan diri.",
+    "status": "Dibuka",
+    "image": "img/poster/seminar-nasional.jpg"
   },
   {
     "id": 4,
@@ -99,8 +108,9 @@
       "Design",
       "Marketing"
     ],
-    "description": "Data contoh: informasi Magang Publikasi FEB.",
-    "status": "Dibuka"
+    "description": "Kesempatan magang untuk mengembangkan keterampilan publikasi, pengelolaan media sosial, dan pembuatan konten kreatif.",
+    "status": "Dibuka",
+    "image": "img/poster/magang-publikasi.jpg"
   },
   {
     "id": 5,
@@ -109,8 +119,9 @@
     "interests": [
       "Teaching"
     ],
-    "description": "Data contoh: informasi Open Recruitment Pengurus UKM Syamsul Ulum.",
-    "status": "Dibuka"
+    "description": "Kesempatan bergabung dalam kepengurusan organisasi mahasiswa periode 2025–2026 untuk mengembangkan kemampuan kepemimpinan dan organisasi.",
+    "status": "Dibuka",
+    "image": "img/poster/syamsul-ulum.jpg"
   },
   {
     "id": 6,
@@ -119,8 +130,9 @@
     "interests": [
       "Marketing"
     ],
-    "description": "Data contoh: informasi Volunteer Career Fair 2026.",
-    "status": "Dibuka"
+    "description": "Kesempatan menjadi relawan dalam kegiatan pameran kampus untuk menambah pengalaman, memperluas relasi, dan meningkatkan kemampuan komunikasi.",
+    "status": "Dibuka",
+    "image": "img/poster/career-fair.jpg"
   },
   {
     "id": 7,
@@ -129,8 +141,9 @@
     "interests": [
       "Marketing"
     ],
-    "description": "Data contoh: informasi Webinar Scroll, Share, Connect.",
-    "status": "Dibuka"
+    "description": "Webinar mengenai transformasi interaksi sosial Generasi Z serta penggunaan media digital secara positif dan bertanggung jawab.",
+    "status": "Dibuka",
+    "image": "img/poster/webinar.jpg"
   },
   {
     "id": 8,
@@ -140,8 +153,9 @@
       "Data Science",
       "Software Engineering"
     ],
-    "description": "Data contoh: informasi Magang Internal Riset Machine Learning.",
-    "status": "Dibuka"
+    "description": "Kesempatan terlibat dalam proyek penelitian machine learning untuk mengembangkan keterampilan analisis data dan kecerdasan buatan.",
+    "status": "Dibuka",
+    "image": "img/poster/riset-ml.jpg"
   },
   {
     "id": 9,
@@ -151,8 +165,9 @@
       "Marketing",
       "UI/UX"
     ],
-    "description": "Data contoh: informasi ScholarsToday Paid Internship.",
-    "status": "Dibuka"
+    "description": "Program magang berbayar di bidang media sosial, SEO, konten digital, dan human resources untuk memperoleh pengalaman kerja profesional.",
+    "status": "Dibuka",
+    "image": "img/poster/scholarstoday.jpg"
   },
   {
     "id": 10,
@@ -161,8 +176,9 @@
     "interests": [
       "Teaching"
     ],
-    "description": "Data contoh: informasi Magang Program Beasiswa.",
-    "status": "Dibuka"
+    "description": "Kesempatan magang bagi mahasiswa untuk mengembangkan keterampilan, menambah pengalaman kerja, serta berkontribusi dalam pelaksanaan program beasiswa.",
+    "status": "Dibuka",
+    "image": "img/poster/magang-beasiswa.jpg"
   },
   {
     "id": 11,
@@ -171,7 +187,8 @@
     "interests": [
       "Teaching"
     ],
-    "description": "Data contoh: informasi Open Recruitment UKM Kebencanaan.",
-    "status": "Dibuka"
+    "description": "Kesempatan bagi mahasiswa bergabung dalam UKM Kebencanaan dan Kegawatdaruratan, meningkatkan kepedulian sosial, serta mengembangkan kemampuan tanggap darurat.",
+    "status": "Dibuka",
+    "image": "img/poster/ukm-kebencanaan.jpg"
   }
 ]
