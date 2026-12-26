@@ -1,117 +1,47 @@
 [
   {
-    "id": 1,
-    "title": "Panitia Trending",
-    "category": "Organisasi",
-    "interests": [
-      "Design",
-      "Marketing"
-    ],
-    "description": "Data contoh: informasi Panitia Trending.",
-    "status": "Dibuka"
-  },
-  {
-    "id": 2,
-    "title": "PMW Seminar",
-    "category": "Seminar",
-    "interests": [
-      "Marketing"
-    ],
-    "description": "Data contoh: informasi PMW Seminar.",
-    "status": "Dibuka"
-  },
-  {
-    "id": 3,
-    "title": "Seminar Nasional",
-    "category": "Seminar",
-    "interests": [
-      "Teaching"
-    ],
-    "description": "Data contoh: informasi Seminar Nasional.",
-    "status": "Dibuka"
-  },
-  {
-    "id": 4,
-    "title": "Magang Publikasi FEB",
-    "category": "Magang",
-    "interests": [
-      "Design",
-      "Marketing"
-    ],
-    "description": "Data contoh: informasi Magang Publikasi FEB.",
-    "status": "Dibuka"
-  },
-  {
-    "id": 5,
-    "title": "Open Recruitment Pengurus UKM Syamsul Ulum",
-    "category": "UKM",
-    "interests": [
-      "Teaching"
-    ],
-    "description": "Data contoh: informasi Open Recruitment Pengurus UKM Syamsul Ulum.",
-    "status": "Dibuka"
-  },
-  {
-    "id": 6,
-    "title": "Volunteer Career Fair 2026",
+    "id": 13,
+    "title": "Open Recruitment Volunteer DCYGE",
     "category": "Volunteer",
     "interests": [
-      "Marketing"
+      "Teaching"
     ],
-    "description": "Data contoh: informasi Volunteer Career Fair 2026.",
-    "status": "Dibuka"
+    "description": "Kesempatan menjadi relawan dalam kegiatan pelestarian lingkungan, mengembangkan kemampuan kepemimpinan, dan berkontribusi positif bagi masyarakat.",
+    "status": "Dibuka",
+    "image": "img/poster/dcyge.jpg"
   },
   {
-    "id": 7,
-    "title": "Webinar Scroll, Share, Connect",
+    "id": 14,
+    "title": "Open Recruitment Volunteer IAT Mengajar",
+    "category": "Volunteer",
+    "interests": [
+      "Teaching"
+    ],
+    "description": "Kesempatan menjadi relawan pengajar untuk mendampingi anak-anak dalam belajar, berbagi ilmu, dan berkontribusi dalam kegiatan sosial pendidikan.",
+    "status": "Dibuka",
+    "image": "img/poster/iat-mengajar.jpg"
+  },
+  {
+    "id": 15,
+    "title": "Open Volunteer EduXplore #6",
+    "category": "Volunteer",
+    "interests": [
+      "Teaching"
+    ],
+    "description": "Kesempatan menjadi relawan pendidikan dan pengabdian masyarakat di Desa Silangjana, Bali Utara, sekaligus mengembangkan pengalaman sosial dan keterampilan kerja sama.",
+    "status": "Dibuka",
+    "image": "img/poster/eduxplore.jpg"
+  },
+  {
+    "id": 16,
+    "title": "International Youth Connection Batch 4",
     "category": "Seminar",
     "interests": [
       "Marketing"
     ],
-    "description": "Data contoh: informasi Webinar Scroll, Share, Connect.",
-    "status": "Dibuka"
-  },
-  {
-    "id": 8,
-    "title": "Magang Internal Riset Machine Learning",
-    "category": "Magang",
-    "interests": [
-      "Data Science",
-      "Software Engineering"
-    ],
-    "description": "Data contoh: informasi Magang Internal Riset Machine Learning.",
-    "status": "Dibuka"
-  },
-  {
-    "id": 9,
-    "title": "ScholarsToday Paid Internship",
-    "category": "Magang",
-    "interests": [
-      "Marketing",
-      "UI/UX"
-    ],
-    "description": "Data contoh: informasi ScholarsToday Paid Internship.",
-    "status": "Dibuka"
-  },
-  {
-    "id": 10,
-    "title": "Magang Program Beasiswa",
-    "category": "Magang",
-    "interests": [
-      "Teaching"
-    ],
-    "description": "Data contoh: informasi Magang Program Beasiswa.",
-    "status": "Dibuka"
-  },
-  {
-    "id": 11,
-    "title": "Open Recruitment UKM Kebencanaan",
-    "category": "UKM",
-    "interests": [
-      "Teaching"
-    ],
-    "description": "Data contoh: informasi Open Recruitment UKM Kebencanaan.",
-    "status": "Dibuka"
+    "description": "Program internasional di Malaysia dan Singapura untuk mengembangkan wawasan global, kemampuan kepemimpinan, dan memperluas jaringan antarnegara.",
+    "status": "Dibuka",
+    "image": "img/poster/youth-connection.jpg"
   },
   {
     "id": 12,
@@ -121,7 +51,144 @@
       "Manufacturing",
       "Software Engineering"
     ],
-    "description": "Data contoh: informasi Talk Show: Next Level Engineering.",
-    "status": "Dibuka"
+    "description": "Seminar mengenai peluang beasiswa S2 melalui jalur LPDP serta persiapan untuk melanjutkan pendidikan ke jenjang yang lebih tinggi.",
+    "status": "Dibuka",
+    "image": "img/poster/talkshow.jpg"
+  },
+  {
+    "id": 17,
+    "title": "Future Career Festival 2025",
+    "category": "Seminar",
+    "interests": [
+      "Marketing"
+    ],
+    "description": "Seminar pengembangan karier untuk menambah wawasan dunia kerja, mengenali potensi diri, dan mempersiapkan masa depan profesional.",
+    "status": "Dibuka",
+    "image": "img/poster/career-festival.jpg"
+  },
+  {
+    "id": 1,
+    "title": "Panitia Trending",
+    "category": "Organisasi",
+    "interests": [
+      "Design",
+      "Marketing"
+    ],
+    "description": "Kesempatan bergabung dalam kepanitiaan untuk mengembangkan kemampuan organisasi, komunikasi, dan kerja sama tim.",
+    "status": "Dibuka",
+    "image": "img/poster/panitia.jpg"
+  },
+  {
+    "id": 2,
+    "title": "PMW Seminar",
+    "category": "Seminar",
+    "interests": [
+      "Marketing"
+    ],
+    "description": "Seminar Program Mahasiswa Wirausaha untuk mengenal dunia bisnis dan mengembangkan ide kewirausahaan mahasiswa.",
+    "status": "Dibuka",
+    "image": "img/poster/pmw.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Seminar Nasional",
+    "category": "Seminar",
+    "interests": [
+      "Teaching"
+    ],
+    "description": "Kegiatan seminar bersama narasumber untuk menambah wawasan serta mengembangkan potensi dan keterampilan diri.",
+    "status": "Dibuka",
+    "image": "img/poster/seminar-nasional.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Magang Publikasi FEB",
+    "category": "Magang",
+    "interests": [
+      "Design",
+      "Marketing"
+    ],
+    "description": "Kesempatan magang untuk mengembangkan keterampilan publikasi, pengelolaan media sosial, dan pembuatan konten kreatif.",
+    "status": "Dibuka",
+    "image": "img/poster/magang-publikasi.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Open Recruitment Pengurus UKM Syamsul Ulum",
+    "category": "UKM",
+    "interests": [
+      "Teaching"
+    ],
+    "description": "Kesempatan bergabung dalam kepengurusan organisasi mahasiswa periode 2025–2026 untuk mengembangkan kemampuan kepemimpinan dan organisasi.",
+    "status": "Dibuka",
+    "image": "img/poster/syamsul-ulum.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Volunteer Career Fair 2026",
+    "category": "Volunteer",
+    "interests": [
+      "Marketing"
+    ],
+    "description": "Kesempatan menjadi relawan dalam kegiatan pameran kampus untuk menambah pengalaman, memperluas relasi, dan meningkatkan kemampuan komunikasi.",
+    "status": "Dibuka",
+    "image": "img/poster/career-fair.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Webinar Scroll, Share, Connect",
+    "category": "Seminar",
+    "interests": [
+      "Marketing"
+    ],
+    "description": "Webinar mengenai transformasi interaksi sosial Generasi Z serta penggunaan media digital secara positif dan bertanggung jawab.",
+    "status": "Dibuka",
+    "image": "img/poster/webinar.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Magang Internal Riset Machine Learning",
+    "category": "Magang",
+    "interests": [
+      "Data Science",
+      "Software Engineering"
+    ],
+    "description": "Kesempatan terlibat dalam proyek penelitian machine learning untuk mengembangkan keterampilan analisis data dan kecerdasan buatan.",
+    "status": "Dibuka",
+    "image": "img/poster/riset-ml.jpg"
+  },
+  {
+    "id": 9,
+    "title": "ScholarsToday Paid Internship",
+    "category": "Magang",
+    "interests": [
+      "Marketing",
+      "UI/UX"
+    ],
+    "description": "Program magang berbayar di bidang media sosial, SEO, konten digital, dan human resources untuk memperoleh pengalaman kerja profesional.",
+    "status": "Dibuka",
+    "image": "img/poster/scholarstoday.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Magang Program Beasiswa",
+    "category": "Magang",
+    "interests": [
+      "Teaching"
+    ],
+    "description": "Kesempatan magang bagi mahasiswa untuk mengembangkan keterampilan, menambah pengalaman kerja, serta berkontribusi dalam pelaksanaan program beasiswa.",
+    "status": "Dibuka",
+    "image": "img/poster/magang-beasiswa.jpg"
+  },
+  {
+    "id": 11,
+    "title": "Open Recruitment UKM Kebencanaan",
+    "category": "UKM",
+    "interests": [
+      "Teaching"
+    ],
+    "description": "Kesempatan bagi mahasiswa bergabung dalam UKM Kebencanaan dan Kegawatdaruratan, meningkatkan kepedulian sosial, serta mengembangkan kemampuan tanggap darurat.",
+    "status": "Dibuka",
+    "image": "img/poster/ukm-kebencanaan.jpg"
   }
 ]

@@ -1,0 +1,20 @@
+.hero { background: linear-gradient(#214d39, #08301f); color: #FAF7EF; border-radius: 32px; padding: clamp(32px, 7vw, 96px) 24px 48px; text-align: center; }
+.merek { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 24px; text-align: left; }
+.merek img { width: min(290px, 60vw); filter: brightness(0) invert(1) sepia(0.12); }
+.nama { font: clamp(56px, 11vw, 140px)/1 "Bowlby One", sans-serif; margin: 0; }
+.hero h1 { font-size: clamp(22px, 3.4vw, 40px); margin: 0; }
+.aksi { display: flex; justify-content: center; gap: 16px; margin-top: 56px; }
+.aksi a, .semua { display: inline-block; border-radius: 10px; padding: 12px 22px; text-decoration: none; }
+.daftar { background: #C9A45C; color: #fff; }
+.masuk { background: #fff; color: #101010; }
+.bagian { margin-top: 112px; text-align: center; }
+.bagian h2 { text-align: left; font-size: clamp(40px, 5vw, 64px); font-weight: 500; letter-spacing: -0.04em; margin: 0 0 32px; }
+.tiga { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; text-align: left; }
+.kartu { color: inherit; text-decoration: none; }
+.baris { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin: 16px 4px 8px; }
+.baris h3 { font-size: 18px; margin: 0; }
+.dibuka { background: #D9D9D9; border-radius: 99px; padding: 4px 10px; font-size: 12px; white-space: nowrap; }
+.semua { background: #1F4D3A; color: #fff; margin-top: 32px; }
+#about { margin-top: 96px; }
+@media (max-width: 900px) { .tiga { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .tiga { grid-template-columns: 1fr; } .merek { text-align: center; } }
