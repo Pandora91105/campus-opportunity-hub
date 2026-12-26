@@ -70,7 +70,7 @@ def load_user():
         g.user = next((u for u in storage.baca(USERS) if u["id"] == uid), None)
         if not g.user:
             session.clear()
-    if request.method == "POST":
+    if request.method in ("POST", "DELETE"):
         token = request.headers.get("X-CSRF-Token") or request.form.get("csrf", "")
         if not token or not secrets.compare_digest(token.encode(), session.get("csrf", "").encode()):
             if request.path.startswith("/api/"):

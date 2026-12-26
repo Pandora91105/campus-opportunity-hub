@@ -61,3 +61,4 @@
     height: 180px;
   }
 }
+#saved-list button.hapus { margin-left: 16px; padding: 6px 14px; border: 1px solid #b3261e; border-radius: 8px; background: none; color: #b3261e; cursor: pointer; }

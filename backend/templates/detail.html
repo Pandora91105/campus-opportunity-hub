@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block title %}{{ info.judul or item.title }} · Campus Opportunity Hub{% endblock %}
+{% block isi %}
+<link rel="stylesheet" href="/filter.css">
+<link rel="stylesheet" href="/detail.css">
+<section class="detail">
+  <h1>{{ info.judul or item.title }}</h1>
+  <div class="meta">
+    <span>{% if info.tanggal %}🕒 {{ info.tanggal }}{% else %}{{ item.category }}{% endif %}</span>
+    <span>{{ info.penulis or item.status }}</span>
+    {% if not g.user or g.user.role == "mahasiswa" %}
+    <span class="simpan">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z"/></svg>
+      {% if g.user %}<button type="button" data-save-id="{{ item.id }}">Save</button>
+      {% else %}<a href="/login">Save</a>{% endif %}
+    </span>
+    {% endif %}
+  </div>
+  <p id="save-message" role="status"></p>
+  {% if gambar %}<img class="poster" src="{{ gambar if gambar.startswith('http') else '/' + gambar.lstrip('/') }}" alt="Poster {{ item.title }}">{% endif %}
+  <div class="isi">
+    {% for teks in info.pembuka or [item.description] %}<p>{{ teks }}</p>{% endfor %}
+    {% for bagian in info.bagian %}
+      <h2>{{ bagian.judul }}</h2>
+      <p>{{ bagian.teks }}</p>
+      {% for k in bagian.kelompok %}
+        {% if k.nama %}<h3>{{ k.nama }}</h3>{% endif %}
+        <ul>{% for poin in k.poin %}<li>{{ poin }}</li>{% endfor %}</ul>
+      {% endfor %}
+    {% endfor %}
+  </div>
+</section>
+<section class="lain">
+  <h2>Interested for more?</h2>
+  <div class="tiga">
+    {% for x in lainnya %}
+    <a class="kartu" href="{{ x.url }}">
+      <div class="gambar">
+        {% if x.image %}<img src="{{ x.image if x.image.startswith('http') else '/' + x.image.lstrip('/') }}" alt="">{% endif %}
+        <span class="lekuk"></span>
+        <span class="panah" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M8 7h9v9"/></svg></span>
+      </div>
+      <h3>{{ x.title }}</h3>
+      <p>{{ x.description }}</p>
+    </a>
+    {% endfor %}
+  </div>
+  <a class="semua" href="/blogs">Lihat semua kegiatan →</a>
+</section>
+{% if g.user and g.user.role == "mahasiswa" %}<script src="/saved.js"></script>{% endif %}
+{% endblock %}

@@ -45,9 +45,29 @@ async function tampilkanLowongan() {
 
       const link = document.createElement("a");
       link.textContent = "Lihat Lowongan";
-      link.href = "/blog/" + encodeURIComponent(item.id);
+      link.href = item.url || "/blog/" + encodeURIComponent(item.id);
 
-      konten.append(judul, kategori, deskripsi, link);
+      const hapus = document.createElement("button");
+      hapus.type = "button";
+      hapus.className = "hapus";
+      hapus.textContent = "Hapus";
+      hapus.onclick = async () => {
+        if (!confirm(`Hapus "${item.title}" dari simpanan?`)) return;
+        hapus.disabled = true;
+        try {
+          const r = await fetch(`/api/saved/${encodeURIComponent(item.id)}`, {
+            method: "DELETE",
+            headers: { "X-CSRF-Token": document.querySelector("meta[name=csrf]").content }
+          });
+          if (!r.ok) throw new Error();
+          await tampilkanLowongan();
+        } catch (e) {
+          pesan.textContent = "Gagal menghapus. Muat ulang halaman lalu coba lagi.";
+          hapus.disabled = false;
+        }
+      };
+
+      konten.append(judul, kategori, deskripsi, link, hapus);
       article.append(gambar, konten);
       daftar.appendChild(article);
     });

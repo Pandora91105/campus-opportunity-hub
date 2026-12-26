@@ -66,3 +66,4 @@ header .judul-halaman img,
 header > a img {
   filter: brightness(0) invert(1);
 }
+.btn.tersimpan { background: #1F4D3A; color: #fff; }

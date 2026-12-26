@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 
 import nh3
-from flask import Flask, g, jsonify, redirect, render_template, request
+from flask import Flask, abort, g, jsonify, redirect, render_template, request
 
 import admin
 import auth
@@ -23,6 +23,8 @@ app.register_blueprint(admin.bp)
 
 def load():
     items = json.loads(DATA.read_text(encoding="utf-8"))
+    for item in items:
+        item["url"] = f"/peluang/{item['id']}"
     published = [p for p in baca(blog.FILE) if p["status"] == "posted"]
     published.sort(key=lambda p: p["diubah"], reverse=True)
     # Hanya kolom publik yang boleh dikirim ke katalog.
@@ -49,6 +51,27 @@ def account():
 @app.get("/index.html")
 def index():
     return redirect("/")
+
+
+@app.get("/peluang/<int:item_id>")
+def detail(item_id):
+    items = load()
+    item = next((i for i in items if i["id"] == item_id), None)
+    if not item:
+        abort(404)
+    info = item.get("detail", {})
+    pilihan = info.get("lainnya")
+    if pilihan:
+        lainnya = [i for i in items if i["id"] in pilihan]
+    else:
+        # kategori yang sama didahulukan
+        lainnya = sorted((i for i in items if i["id"] != item_id),
+                         key=lambda i: i["category"] != item["category"])[:3]
+    gambar = item.get("image", "")
+    banner = "img/poster/panitia-banner.jpg"
+    if item["title"] == "Panitia Trending" and (BASE.parent / "frontend" / banner).exists():
+        gambar = banner
+    return render_template("detail.html", item=item, info=info, gambar=gambar, lainnya=lainnya)
 
 
 @app.get("/api/categories")
@@ -127,6 +150,18 @@ def save_opportunity(item_id):
         message="Lowongan berhasil disimpan.",
         saved=True
     ), 201
+
+
+@app.delete("/api/saved/<item_id>")
+def unsave_opportunity(item_id):
+    uid = auth.require_role("mahasiswa")
+
+    def proses(data):
+        data[:] = [s for s in data
+                   if not (s["user_id"] == uid and s["opportunity_id"] == item_id)]
+
+    ubah(SAVED_FILE, proses)
+    return jsonify(message="Lowongan dihapus dari simpanan.", saved=False)
 
 
 @app.get("/api/saved")

@@ -8,7 +8,73 @@
     ],
     "description": "Kesempatan menjadi relawan dalam kegiatan pelestarian lingkungan, mengembangkan kemampuan kepemimpinan, dan berkontribusi positif bagi masyarakat.",
     "status": "Dibuka",
-    "image": "img/poster/dcyge.jpg"
+    "image": "img/poster/dcyge.jpg",
+    "detail": {
+      "pembuka": [
+        "Kesempatan menjadi relawan dalam kegiatan pelestarian lingkungan, mengembangkan kemampuan kepemimpinan, dan berkontribusi positif bagi masyarakat.",
+        "Catatan: rincian di halaman ini adalah data contoh untuk keperluan tugas."
+      ],
+      "bagian": [
+        {
+          "judul": "Tugas Relawan",
+          "teks": "Gambaran kegiatan yang akan kamu ikuti:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Membantu persiapan dan pelaksanaan kegiatan di lapangan.",
+                "Mendampingi peserta atau masyarakat sasaran.",
+                "Mendokumentasikan kegiatan dan membuat laporan singkat."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Persyaratan Pendaftaran",
+          "teks": "Persyaratan umum calon peserta:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mahasiswa aktif Telkom University.",
+                "Berkomitmen mengikuti kegiatan sampai selesai.",
+                "Mampu berkomunikasi dan bekerja sama.",
+                "Mengisi formulir pendaftaran."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Benefit",
+          "teks": "Yang kamu dapatkan:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Sertifikat relawan.",
+                "Pengalaman sosial dan kerja tim.",
+                "Relasi baru dengan sesama relawan."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Periode Pendaftaran",
+          "teks": "Jadwal mengikuti informasi pada poster.",
+          "kelompok": []
+        },
+        {
+          "judul": "Link Pendaftaran",
+          "teks": "Tautan pendaftaran belum tersedia (data contoh).",
+          "kelompok": []
+        },
+        {
+          "judul": "Contact Us",
+          "teks": "info@cappo.test (contoh)",
+          "kelompok": []
+        }
+      ]
+    }
   },
   {
     "id": 14,
@@ -19,7 +85,73 @@
     ],
     "description": "Kesempatan menjadi relawan pengajar untuk mendampingi anak-anak dalam belajar, berbagi ilmu, dan berkontribusi dalam kegiatan sosial pendidikan.",
     "status": "Dibuka",
-    "image": "img/poster/iat-mengajar.jpg"
+    "image": "img/poster/iat-mengajar.jpg",
+    "detail": {
+      "pembuka": [
+        "Kesempatan menjadi relawan pengajar untuk mendampingi anak-anak dalam belajar, berbagi ilmu, dan berkontribusi dalam kegiatan sosial pendidikan.",
+        "Catatan: rincian di halaman ini adalah data contoh untuk keperluan tugas."
+      ],
+      "bagian": [
+        {
+          "judul": "Tugas Relawan",
+          "teks": "Gambaran kegiatan yang akan kamu ikuti:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Membantu persiapan dan pelaksanaan kegiatan di lapangan.",
+                "Mendampingi peserta atau masyarakat sasaran.",
+                "Mendokumentasikan kegiatan dan membuat laporan singkat."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Persyaratan Pendaftaran",
+          "teks": "Persyaratan umum calon peserta:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mahasiswa aktif Telkom University.",
+                "Berkomitmen mengikuti kegiatan sampai selesai.",
+                "Mampu berkomunikasi dan bekerja sama.",
+                "Mengisi formulir pendaftaran."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Benefit",
+          "teks": "Yang kamu dapatkan:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Sertifikat relawan.",
+                "Pengalaman sosial dan kerja tim.",
+                "Relasi baru dengan sesama relawan."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Periode Pendaftaran",
+          "teks": "Jadwal mengikuti informasi pada poster.",
+          "kelompok": []
+        },
+        {
+          "judul": "Link Pendaftaran",
+          "teks": "Tautan pendaftaran belum tersedia (data contoh).",
+          "kelompok": []
+        },
+        {
+          "judul": "Contact Us",
+          "teks": "info@cappo.test (contoh)",
+          "kelompok": []
+        }
+      ]
+    }
   },
   {
     "id": 15,
@@ -30,7 +162,73 @@
     ],
     "description": "Kesempatan menjadi relawan pendidikan dan pengabdian masyarakat di Desa Silangjana, Bali Utara, sekaligus mengembangkan pengalaman sosial dan keterampilan kerja sama.",
     "status": "Dibuka",
-    "image": "img/poster/eduxplore.jpg"
+    "image": "img/poster/eduxplore.jpg",
+    "detail": {
+      "pembuka": [
+        "Kesempatan menjadi relawan pendidikan dan pengabdian masyarakat di Desa Silangjana, Bali Utara, sekaligus mengembangkan pengalaman sosial dan keterampilan kerja sama.",
+        "Catatan: rincian di halaman ini adalah data contoh untuk keperluan tugas."
+      ],
+      "bagian": [
+        {
+          "judul": "Tugas Relawan",
+          "teks": "Gambaran kegiatan yang akan kamu ikuti:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Membantu persiapan dan pelaksanaan kegiatan di lapangan.",
+                "Mendampingi peserta atau masyarakat sasaran.",
+                "Mendokumentasikan kegiatan dan membuat laporan singkat."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Persyaratan Pendaftaran",
+          "teks": "Persyaratan umum calon peserta:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mahasiswa aktif Telkom University.",
+                "Berkomitmen mengikuti kegiatan sampai selesai.",
+                "Mampu berkomunikasi dan bekerja sama.",
+                "Mengisi formulir pendaftaran."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Benefit",
+          "teks": "Yang kamu dapatkan:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Sertifikat relawan.",
+                "Pengalaman sosial dan kerja tim.",
+                "Relasi baru dengan sesama relawan."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Periode Pendaftaran",
+          "teks": "Jadwal mengikuti informasi pada poster.",
+          "kelompok": []
+        },
+        {
+          "judul": "Link Pendaftaran",
+          "teks": "Tautan pendaftaran belum tersedia (data contoh).",
+          "kelompok": []
+        },
+        {
+          "judul": "Contact Us",
+          "teks": "info@cappo.test (contoh)",
+          "kelompok": []
+        }
+      ]
+    }
   },
   {
     "id": 16,
@@ -41,7 +239,73 @@
     ],
     "description": "Program internasional di Malaysia dan Singapura untuk mengembangkan wawasan global, kemampuan kepemimpinan, dan memperluas jaringan antarnegara.",
     "status": "Dibuka",
-    "image": "img/poster/youth-connection.jpg"
+    "image": "img/poster/youth-connection.jpg",
+    "detail": {
+      "pembuka": [
+        "Program internasional di Malaysia dan Singapura untuk mengembangkan wawasan global, kemampuan kepemimpinan, dan memperluas jaringan antarnegara.",
+        "Catatan: rincian di halaman ini adalah data contoh untuk keperluan tugas."
+      ],
+      "bagian": [
+        {
+          "judul": "Rangkaian Acara",
+          "teks": "Gambaran kegiatan yang akan kamu ikuti:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Registrasi dan pembukaan.",
+                "Pemaparan materi oleh narasumber.",
+                "Sesi tanya jawab dan penutupan."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Persyaratan Pendaftaran",
+          "teks": "Persyaratan umum calon peserta:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mahasiswa aktif Telkom University.",
+                "Berkomitmen mengikuti kegiatan sampai selesai.",
+                "Mampu berkomunikasi dan bekerja sama.",
+                "Mengisi formulir pendaftaran."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Benefit",
+          "teks": "Yang kamu dapatkan:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Wawasan baru dari narasumber.",
+                "E-sertifikat peserta.",
+                "Kesempatan memperluas relasi."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Periode Pendaftaran",
+          "teks": "Jadwal mengikuti informasi pada poster.",
+          "kelompok": []
+        },
+        {
+          "judul": "Link Pendaftaran",
+          "teks": "Tautan pendaftaran belum tersedia (data contoh).",
+          "kelompok": []
+        },
+        {
+          "judul": "Contact Us",
+          "teks": "info@cappo.test (contoh)",
+          "kelompok": []
+        }
+      ]
+    }
   },
   {
     "id": 12,
@@ -53,7 +317,73 @@
     ],
     "description": "Seminar mengenai peluang beasiswa S2 melalui jalur LPDP serta persiapan untuk melanjutkan pendidikan ke jenjang yang lebih tinggi.",
     "status": "Dibuka",
-    "image": "img/poster/talkshow.jpg"
+    "image": "img/poster/talkshow.jpg",
+    "detail": {
+      "pembuka": [
+        "Seminar mengenai peluang beasiswa S2 melalui jalur LPDP serta persiapan untuk melanjutkan pendidikan ke jenjang yang lebih tinggi.",
+        "Catatan: rincian di halaman ini adalah data contoh untuk keperluan tugas."
+      ],
+      "bagian": [
+        {
+          "judul": "Rangkaian Acara",
+          "teks": "Gambaran kegiatan yang akan kamu ikuti:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Registrasi dan pembukaan.",
+                "Pemaparan materi oleh narasumber.",
+                "Sesi tanya jawab dan penutupan."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Persyaratan Pendaftaran",
+          "teks": "Persyaratan umum calon peserta:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mahasiswa aktif Telkom University.",
+                "Berkomitmen mengikuti kegiatan sampai selesai.",
+                "Mampu berkomunikasi dan bekerja sama.",
+                "Mengisi formulir pendaftaran."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Benefit",
+          "teks": "Yang kamu dapatkan:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Wawasan baru dari narasumber.",
+                "E-sertifikat peserta.",
+                "Kesempatan memperluas relasi."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Periode Pendaftaran",
+          "teks": "Jadwal mengikuti informasi pada poster.",
+          "kelompok": []
+        },
+        {
+          "judul": "Link Pendaftaran",
+          "teks": "Tautan pendaftaran belum tersedia (data contoh).",
+          "kelompok": []
+        },
+        {
+          "judul": "Contact Us",
+          "teks": "info@cappo.test (contoh)",
+          "kelompok": []
+        }
+      ]
+    }
   },
   {
     "id": 17,
@@ -64,7 +394,73 @@
     ],
     "description": "Seminar pengembangan karier untuk menambah wawasan dunia kerja, mengenali potensi diri, dan mempersiapkan masa depan profesional.",
     "status": "Dibuka",
-    "image": "img/poster/career-festival.jpg"
+    "image": "img/poster/career-festival.jpg",
+    "detail": {
+      "pembuka": [
+        "Seminar pengembangan karier untuk menambah wawasan dunia kerja, mengenali potensi diri, dan mempersiapkan masa depan profesional.",
+        "Catatan: rincian di halaman ini adalah data contoh untuk keperluan tugas."
+      ],
+      "bagian": [
+        {
+          "judul": "Rangkaian Acara",
+          "teks": "Gambaran kegiatan yang akan kamu ikuti:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Registrasi dan pembukaan.",
+                "Pemaparan materi oleh narasumber.",
+                "Sesi tanya jawab dan penutupan."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Persyaratan Pendaftaran",
+          "teks": "Persyaratan umum calon peserta:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mahasiswa aktif Telkom University.",
+                "Berkomitmen mengikuti kegiatan sampai selesai.",
+                "Mampu berkomunikasi dan bekerja sama.",
+                "Mengisi formulir pendaftaran."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Benefit",
+          "teks": "Yang kamu dapatkan:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Wawasan baru dari narasumber.",
+                "E-sertifikat peserta.",
+                "Kesempatan memperluas relasi."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Periode Pendaftaran",
+          "teks": "Jadwal mengikuti informasi pada poster.",
+          "kelompok": []
+        },
+        {
+          "judul": "Link Pendaftaran",
+          "teks": "Tautan pendaftaran belum tersedia (data contoh).",
+          "kelompok": []
+        },
+        {
+          "judul": "Contact Us",
+          "teks": "info@cappo.test (contoh)",
+          "kelompok": []
+        }
+      ]
+    }
   },
   {
     "id": 1,
@@ -76,7 +472,122 @@
     ],
     "description": "Kesempatan bergabung dalam kepanitiaan untuk mengembangkan kemampuan organisasi, komunikasi, dan kerja sama tim.",
     "status": "Dibuka",
-    "image": "img/poster/panitia.jpg"
+    "image": "img/poster/panitia.jpg",
+    "detail": {
+      "judul": "Open Recruitment Panitia Chemistry Research and Paper Training",
+      "tanggal": "28 Desember 2026",
+      "penulis": "Tralale Lalaleo",
+      "lainnya": [
+        18,
+        19,
+        20
+      ],
+      "pembuka": [
+        "Chemistry Research and Paper Training merupakan kegiatan pelatihan yang berfokus pada pengembangan kemampuan penelitian dan penulisan karya ilmiah. Kegiatan ini dirancang untuk meningkatkan pemahaman peserta mengenai proses penelitian, penyusunan paper, serta kemampuan akademik lainnya.",
+        "Untuk menyukseskan kegiatan ini, kami mengundang mahasiswa yang memiliki semangat, kreativitas, dan tanggung jawab untuk bergabung menjadi bagian dari panitia."
+      ],
+      "bagian": [
+        {
+          "judul": "Divisi yang dibuka",
+          "teks": "Terdapat beberapa divisi yang dapat kamu pilih sesuai dengan minat dan kemampuanmu.",
+          "kelompok": [
+            {
+              "nama": "1. Divisi Acara",
+              "poin": [
+                "Menyusun konsep dan rangkaian kegiatan.",
+                "Membuat rundown kegiatan.",
+                "Mengatur jalannya acara dari awal hingga akhir.",
+                "Berkoordinasi dengan seluruh divisi terkait pelaksanaan acara."
+              ]
+            },
+            {
+              "nama": "2. Divisi Hubungan Masyarakat (Humas)",
+              "poin": [
+                "Menjadi penghubung antara panitia dan pihak eksternal.",
+                "Menyebarkan informasi terkait kegiatan.",
+                "Mengelola komunikasi dengan peserta dan pihak terkait.",
+                "Membantu proses publikasi dan koordinasi kegiatan."
+              ]
+            },
+            {
+              "nama": "3. Divisi Publikasi, Dekorasi, dan Dokumentasi (PDD)",
+              "poin": [
+                "Membuat desain publikasi dan kebutuhan visual kegiatan.",
+                "Mengelola konten media sosial.",
+                "Menyiapkan dekorasi dan kebutuhan visual acara.",
+                "Mendokumentasikan seluruh rangkaian kegiatan."
+              ]
+            },
+            {
+              "nama": "4. Divisi Konsumsi",
+              "poin": [
+                "Menyusun kebutuhan konsumsi panitia dan peserta.",
+                "Melakukan koordinasi dengan penyedia konsumsi.",
+                "Mengatur distribusi makanan dan minuman selama kegiatan."
+              ]
+            },
+            {
+              "nama": "5. Divisi Logistik",
+              "poin": [
+                "Menyiapkan perlengkapan dan peralatan kegiatan.",
+                "Melakukan inventarisasi kebutuhan acara.",
+                "Memastikan seluruh perlengkapan tersedia dan berfungsi dengan baik."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Persyaratan Pendaftaran",
+          "teks": "Berikut persyaratan umum bagi calon panitia:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mahasiswa aktif Telkom University.",
+                "Memiliki komitmen dan rasa tanggung jawab.",
+                "Mampu bekerja sama dalam tim.",
+                "Bersedia mengikuti seluruh rangkaian persiapan dan pelaksanaan kegiatan.",
+                "Memiliki ketertarikan untuk berkontribusi dalam kegiatan akademik.",
+                "Mengisi formulir pendaftaran sesuai dengan ketentuan.",
+                "Bersedia mengikuti tahapan seleksi yang telah ditentukan."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Benefit",
+          "teks": "Dengan bergabung menjadi bagian dari kepanitiaan, kamu berkesempatan untuk:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mengembangkan kemampuan komunikasi dan kerja sama tim.",
+                "Mendapatkan pengalaman dalam mengelola kegiatan.",
+                "Meningkatkan kemampuan problem solving dan manajemen waktu.",
+                "Memperluas relasi dan koneksi.",
+                "Mendapatkan sertifikat kepanitiaan.",
+                "Menambah pengalaman organisasi dan portofolio."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Periode Pendaftaran",
+          "teks": "28 Desember 2026 - 5 Januari 2027",
+          "kelompok": []
+        },
+        {
+          "judul": "Link Pendaftaran",
+          "teks": "bit.ly/pendaftaranPanitiaResearch",
+          "kelompok": []
+        },
+        {
+          "judul": "Contact Us",
+          "teks": "apala@gmail.com (admin)",
+          "kelompok": []
+        }
+      ]
+    }
   },
   {
     "id": 2,
@@ -87,7 +598,73 @@
     ],
     "description": "Seminar Program Mahasiswa Wirausaha untuk mengenal dunia bisnis dan mengembangkan ide kewirausahaan mahasiswa.",
     "status": "Dibuka",
-    "image": "img/poster/pmw.jpg"
+    "image": "img/poster/pmw.jpg",
+    "detail": {
+      "pembuka": [
+        "Seminar Program Mahasiswa Wirausaha untuk mengenal dunia bisnis dan mengembangkan ide kewirausahaan mahasiswa.",
+        "Catatan: rincian di halaman ini adalah data contoh untuk keperluan tugas."
+      ],
+      "bagian": [
+        {
+          "judul": "Rangkaian Acara",
+          "teks": "Gambaran kegiatan yang akan kamu ikuti:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Registrasi dan pembukaan.",
+                "Pemaparan materi oleh narasumber.",
+                "Sesi tanya jawab dan penutupan."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Persyaratan Pendaftaran",
+          "teks": "Persyaratan umum calon peserta:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mahasiswa aktif Telkom University.",
+                "Berkomitmen mengikuti kegiatan sampai selesai.",
+                "Mampu berkomunikasi dan bekerja sama.",
+                "Mengisi formulir pendaftaran."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Benefit",
+          "teks": "Yang kamu dapatkan:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Wawasan baru dari narasumber.",
+                "E-sertifikat peserta.",
+                "Kesempatan memperluas relasi."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Periode Pendaftaran",
+          "teks": "Jadwal mengikuti informasi pada poster.",
+          "kelompok": []
+        },
+        {
+          "judul": "Link Pendaftaran",
+          "teks": "Tautan pendaftaran belum tersedia (data contoh).",
+          "kelompok": []
+        },
+        {
+          "judul": "Contact Us",
+          "teks": "info@cappo.test (contoh)",
+          "kelompok": []
+        }
+      ]
+    }
   },
   {
     "id": 3,
@@ -98,7 +675,73 @@
     ],
     "description": "Kegiatan seminar bersama narasumber untuk menambah wawasan serta mengembangkan potensi dan keterampilan diri.",
     "status": "Dibuka",
-    "image": "img/poster/seminar-nasional.jpg"
+    "image": "img/poster/seminar-nasional.jpg",
+    "detail": {
+      "pembuka": [
+        "Kegiatan seminar bersama narasumber untuk menambah wawasan serta mengembangkan potensi dan keterampilan diri.",
+        "Catatan: rincian di halaman ini adalah data contoh untuk keperluan tugas."
+      ],
+      "bagian": [
+        {
+          "judul": "Rangkaian Acara",
+          "teks": "Gambaran kegiatan yang akan kamu ikuti:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Registrasi dan pembukaan.",
+                "Pemaparan materi oleh narasumber.",
+                "Sesi tanya jawab dan penutupan."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Persyaratan Pendaftaran",
+          "teks": "Persyaratan umum calon peserta:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mahasiswa aktif Telkom University.",
+                "Berkomitmen mengikuti kegiatan sampai selesai.",
+                "Mampu berkomunikasi dan bekerja sama.",
+                "Mengisi formulir pendaftaran."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Benefit",
+          "teks": "Yang kamu dapatkan:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Wawasan baru dari narasumber.",
+                "E-sertifikat peserta.",
+                "Kesempatan memperluas relasi."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Periode Pendaftaran",
+          "teks": "Jadwal mengikuti informasi pada poster.",
+          "kelompok": []
+        },
+        {
+          "judul": "Link Pendaftaran",
+          "teks": "Tautan pendaftaran belum tersedia (data contoh).",
+          "kelompok": []
+        },
+        {
+          "judul": "Contact Us",
+          "teks": "info@cappo.test (contoh)",
+          "kelompok": []
+        }
+      ]
+    }
   },
   {
     "id": 4,
@@ -110,7 +753,73 @@
     ],
     "description": "Kesempatan magang untuk mengembangkan keterampilan publikasi, pengelolaan media sosial, dan pembuatan konten kreatif.",
     "status": "Dibuka",
-    "image": "img/poster/magang-publikasi.jpg"
+    "image": "img/poster/magang-publikasi.jpg",
+    "detail": {
+      "pembuka": [
+        "Kesempatan magang untuk mengembangkan keterampilan publikasi, pengelolaan media sosial, dan pembuatan konten kreatif.",
+        "Catatan: rincian di halaman ini adalah data contoh untuk keperluan tugas."
+      ],
+      "bagian": [
+        {
+          "judul": "Tanggung Jawab",
+          "teks": "Gambaran kegiatan yang akan kamu ikuti:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mengerjakan tugas sesuai posisi yang dipilih.",
+                "Berkoordinasi dengan pembimbing secara berkala.",
+                "Menyusun laporan akhir magang."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Persyaratan Pendaftaran",
+          "teks": "Persyaratan umum calon peserta:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mahasiswa aktif Telkom University.",
+                "Berkomitmen mengikuti kegiatan sampai selesai.",
+                "Mampu berkomunikasi dan bekerja sama.",
+                "Mengisi formulir pendaftaran."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Benefit",
+          "teks": "Yang kamu dapatkan:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Pengalaman kerja nyata.",
+                "Bimbingan dari pembimbing.",
+                "Sertifikat magang."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Periode Pendaftaran",
+          "teks": "Jadwal mengikuti informasi pada poster.",
+          "kelompok": []
+        },
+        {
+          "judul": "Link Pendaftaran",
+          "teks": "Tautan pendaftaran belum tersedia (data contoh).",
+          "kelompok": []
+        },
+        {
+          "judul": "Contact Us",
+          "teks": "info@cappo.test (contoh)",
+          "kelompok": []
+        }
+      ]
+    }
   },
   {
     "id": 5,
@@ -121,7 +830,73 @@
     ],
     "description": "Kesempatan bergabung dalam kepengurusan organisasi mahasiswa periode 2025–2026 untuk mengembangkan kemampuan kepemimpinan dan organisasi.",
     "status": "Dibuka",
-    "image": "img/poster/syamsul-ulum.jpg"
+    "image": "img/poster/syamsul-ulum.jpg",
+    "detail": {
+      "pembuka": [
+        "Kesempatan bergabung dalam kepengurusan organisasi mahasiswa periode 2025–2026 untuk mengembangkan kemampuan kepemimpinan dan organisasi.",
+        "Catatan: rincian di halaman ini adalah data contoh untuk keperluan tugas."
+      ],
+      "bagian": [
+        {
+          "judul": "Kegiatan Anggota",
+          "teks": "Gambaran kegiatan yang akan kamu ikuti:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mengikuti latihan atau pertemuan rutin.",
+                "Terlibat dalam program kerja UKM.",
+                "Berpartisipasi dalam kegiatan atau lomba."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Persyaratan Pendaftaran",
+          "teks": "Persyaratan umum calon peserta:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mahasiswa aktif Telkom University.",
+                "Berkomitmen mengikuti kegiatan sampai selesai.",
+                "Mampu berkomunikasi dan bekerja sama.",
+                "Mengisi formulir pendaftaran."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Benefit",
+          "teks": "Yang kamu dapatkan:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Pengembangan minat dan bakat.",
+                "Pengalaman berorganisasi.",
+                "Relasi lintas program studi."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Periode Pendaftaran",
+          "teks": "Jadwal mengikuti informasi pada poster.",
+          "kelompok": []
+        },
+        {
+          "judul": "Link Pendaftaran",
+          "teks": "Tautan pendaftaran belum tersedia (data contoh).",
+          "kelompok": []
+        },
+        {
+          "judul": "Contact Us",
+          "teks": "info@cappo.test (contoh)",
+          "kelompok": []
+        }
+      ]
+    }
   },
   {
     "id": 6,
@@ -132,7 +907,73 @@
     ],
     "description": "Kesempatan menjadi relawan dalam kegiatan pameran kampus untuk menambah pengalaman, memperluas relasi, dan meningkatkan kemampuan komunikasi.",
     "status": "Dibuka",
-    "image": "img/poster/career-fair.jpg"
+    "image": "img/poster/career-fair.jpg",
+    "detail": {
+      "pembuka": [
+        "Kesempatan menjadi relawan dalam kegiatan pameran kampus untuk menambah pengalaman, memperluas relasi, dan meningkatkan kemampuan komunikasi.",
+        "Catatan: rincian di halaman ini adalah data contoh untuk keperluan tugas."
+      ],
+      "bagian": [
+        {
+          "judul": "Tugas Relawan",
+          "teks": "Gambaran kegiatan yang akan kamu ikuti:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Membantu persiapan dan pelaksanaan kegiatan di lapangan.",
+                "Mendampingi peserta atau masyarakat sasaran.",
+                "Mendokumentasikan kegiatan dan membuat laporan singkat."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Persyaratan Pendaftaran",
+          "teks": "Persyaratan umum calon peserta:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mahasiswa aktif Telkom University.",
+                "Berkomitmen mengikuti kegiatan sampai selesai.",
+                "Mampu berkomunikasi dan bekerja sama.",
+                "Mengisi formulir pendaftaran."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Benefit",
+          "teks": "Yang kamu dapatkan:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Sertifikat relawan.",
+                "Pengalaman sosial dan kerja tim.",
+                "Relasi baru dengan sesama relawan."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Periode Pendaftaran",
+          "teks": "Jadwal mengikuti informasi pada poster.",
+          "kelompok": []
+        },
+        {
+          "judul": "Link Pendaftaran",
+          "teks": "Tautan pendaftaran belum tersedia (data contoh).",
+          "kelompok": []
+        },
+        {
+          "judul": "Contact Us",
+          "teks": "info@cappo.test (contoh)",
+          "kelompok": []
+        }
+      ]
+    }
   },
   {
     "id": 7,
@@ -143,7 +984,73 @@
     ],
     "description": "Webinar mengenai transformasi interaksi sosial Generasi Z serta penggunaan media digital secara positif dan bertanggung jawab.",
     "status": "Dibuka",
-    "image": "img/poster/webinar.jpg"
+    "image": "img/poster/webinar.jpg",
+    "detail": {
+      "pembuka": [
+        "Webinar mengenai transformasi interaksi sosial Generasi Z serta penggunaan media digital secara positif dan bertanggung jawab.",
+        "Catatan: rincian di halaman ini adalah data contoh untuk keperluan tugas."
+      ],
+      "bagian": [
+        {
+          "judul": "Rangkaian Acara",
+          "teks": "Gambaran kegiatan yang akan kamu ikuti:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Registrasi dan pembukaan.",
+                "Pemaparan materi oleh narasumber.",
+                "Sesi tanya jawab dan penutupan."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Persyaratan Pendaftaran",
+          "teks": "Persyaratan umum calon peserta:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mahasiswa aktif Telkom University.",
+                "Berkomitmen mengikuti kegiatan sampai selesai.",
+                "Mampu berkomunikasi dan bekerja sama.",
+                "Mengisi formulir pendaftaran."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Benefit",
+          "teks": "Yang kamu dapatkan:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Wawasan baru dari narasumber.",
+                "E-sertifikat peserta.",
+                "Kesempatan memperluas relasi."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Periode Pendaftaran",
+          "teks": "Jadwal mengikuti informasi pada poster.",
+          "kelompok": []
+        },
+        {
+          "judul": "Link Pendaftaran",
+          "teks": "Tautan pendaftaran belum tersedia (data contoh).",
+          "kelompok": []
+        },
+        {
+          "judul": "Contact Us",
+          "teks": "info@cappo.test (contoh)",
+          "kelompok": []
+        }
+      ]
+    }
   },
   {
     "id": 8,
@@ -155,7 +1062,73 @@
     ],
     "description": "Kesempatan terlibat dalam proyek penelitian machine learning untuk mengembangkan keterampilan analisis data dan kecerdasan buatan.",
     "status": "Dibuka",
-    "image": "img/poster/riset-ml.jpg"
+    "image": "img/poster/riset-ml.jpg",
+    "detail": {
+      "pembuka": [
+        "Kesempatan terlibat dalam proyek penelitian machine learning untuk mengembangkan keterampilan analisis data dan kecerdasan buatan.",
+        "Catatan: rincian di halaman ini adalah data contoh untuk keperluan tugas."
+      ],
+      "bagian": [
+        {
+          "judul": "Tanggung Jawab",
+          "teks": "Gambaran kegiatan yang akan kamu ikuti:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mengerjakan tugas sesuai posisi yang dipilih.",
+                "Berkoordinasi dengan pembimbing secara berkala.",
+                "Menyusun laporan akhir magang."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Persyaratan Pendaftaran",
+          "teks": "Persyaratan umum calon peserta:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mahasiswa aktif Telkom University.",
+                "Berkomitmen mengikuti kegiatan sampai selesai.",
+                "Mampu berkomunikasi dan bekerja sama.",
+                "Mengisi formulir pendaftaran."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Benefit",
+          "teks": "Yang kamu dapatkan:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Pengalaman kerja nyata.",
+                "Bimbingan dari pembimbing.",
+                "Sertifikat magang."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Periode Pendaftaran",
+          "teks": "Jadwal mengikuti informasi pada poster.",
+          "kelompok": []
+        },
+        {
+          "judul": "Link Pendaftaran",
+          "teks": "Tautan pendaftaran belum tersedia (data contoh).",
+          "kelompok": []
+        },
+        {
+          "judul": "Contact Us",
+          "teks": "info@cappo.test (contoh)",
+          "kelompok": []
+        }
+      ]
+    }
   },
   {
     "id": 9,
@@ -167,7 +1140,73 @@
     ],
     "description": "Program magang berbayar di bidang media sosial, SEO, konten digital, dan human resources untuk memperoleh pengalaman kerja profesional.",
     "status": "Dibuka",
-    "image": "img/poster/scholarstoday.jpg"
+    "image": "img/poster/scholarstoday.jpg",
+    "detail": {
+      "pembuka": [
+        "Program magang berbayar di bidang media sosial, SEO, konten digital, dan human resources untuk memperoleh pengalaman kerja profesional.",
+        "Catatan: rincian di halaman ini adalah data contoh untuk keperluan tugas."
+      ],
+      "bagian": [
+        {
+          "judul": "Tanggung Jawab",
+          "teks": "Gambaran kegiatan yang akan kamu ikuti:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mengerjakan tugas sesuai posisi yang dipilih.",
+                "Berkoordinasi dengan pembimbing secara berkala.",
+                "Menyusun laporan akhir magang."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Persyaratan Pendaftaran",
+          "teks": "Persyaratan umum calon peserta:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mahasiswa aktif Telkom University.",
+                "Berkomitmen mengikuti kegiatan sampai selesai.",
+                "Mampu berkomunikasi dan bekerja sama.",
+                "Mengisi formulir pendaftaran."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Benefit",
+          "teks": "Yang kamu dapatkan:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Pengalaman kerja nyata.",
+                "Bimbingan dari pembimbing.",
+                "Sertifikat magang."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Periode Pendaftaran",
+          "teks": "Jadwal mengikuti informasi pada poster.",
+          "kelompok": []
+        },
+        {
+          "judul": "Link Pendaftaran",
+          "teks": "Tautan pendaftaran belum tersedia (data contoh).",
+          "kelompok": []
+        },
+        {
+          "judul": "Contact Us",
+          "teks": "info@cappo.test (contoh)",
+          "kelompok": []
+        }
+      ]
+    }
   },
   {
     "id": 10,
@@ -178,7 +1217,73 @@
     ],
     "description": "Kesempatan magang bagi mahasiswa untuk mengembangkan keterampilan, menambah pengalaman kerja, serta berkontribusi dalam pelaksanaan program beasiswa.",
     "status": "Dibuka",
-    "image": "img/poster/magang-beasiswa.jpg"
+    "image": "img/poster/magang-beasiswa.jpg",
+    "detail": {
+      "pembuka": [
+        "Kesempatan magang bagi mahasiswa untuk mengembangkan keterampilan, menambah pengalaman kerja, serta berkontribusi dalam pelaksanaan program beasiswa.",
+        "Catatan: rincian di halaman ini adalah data contoh untuk keperluan tugas."
+      ],
+      "bagian": [
+        {
+          "judul": "Tanggung Jawab",
+          "teks": "Gambaran kegiatan yang akan kamu ikuti:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mengerjakan tugas sesuai posisi yang dipilih.",
+                "Berkoordinasi dengan pembimbing secara berkala.",
+                "Menyusun laporan akhir magang."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Persyaratan Pendaftaran",
+          "teks": "Persyaratan umum calon peserta:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mahasiswa aktif Telkom University.",
+                "Berkomitmen mengikuti kegiatan sampai selesai.",
+                "Mampu berkomunikasi dan bekerja sama.",
+                "Mengisi formulir pendaftaran."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Benefit",
+          "teks": "Yang kamu dapatkan:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Pengalaman kerja nyata.",
+                "Bimbingan dari pembimbing.",
+                "Sertifikat magang."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Periode Pendaftaran",
+          "teks": "Jadwal mengikuti informasi pada poster.",
+          "kelompok": []
+        },
+        {
+          "judul": "Link Pendaftaran",
+          "teks": "Tautan pendaftaran belum tersedia (data contoh).",
+          "kelompok": []
+        },
+        {
+          "judul": "Contact Us",
+          "teks": "info@cappo.test (contoh)",
+          "kelompok": []
+        }
+      ]
+    }
   },
   {
     "id": 11,
@@ -189,6 +1294,297 @@
     ],
     "description": "Kesempatan bagi mahasiswa bergabung dalam UKM Kebencanaan dan Kegawatdaruratan, meningkatkan kepedulian sosial, serta mengembangkan kemampuan tanggap darurat.",
     "status": "Dibuka",
-    "image": "img/poster/ukm-kebencanaan.jpg"
+    "image": "img/poster/ukm-kebencanaan.jpg",
+    "detail": {
+      "pembuka": [
+        "Kesempatan bagi mahasiswa bergabung dalam UKM Kebencanaan dan Kegawatdaruratan, meningkatkan kepedulian sosial, serta mengembangkan kemampuan tanggap darurat.",
+        "Catatan: rincian di halaman ini adalah data contoh untuk keperluan tugas."
+      ],
+      "bagian": [
+        {
+          "judul": "Kegiatan Anggota",
+          "teks": "Gambaran kegiatan yang akan kamu ikuti:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mengikuti latihan atau pertemuan rutin.",
+                "Terlibat dalam program kerja UKM.",
+                "Berpartisipasi dalam kegiatan atau lomba."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Persyaratan Pendaftaran",
+          "teks": "Persyaratan umum calon peserta:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mahasiswa aktif Telkom University.",
+                "Berkomitmen mengikuti kegiatan sampai selesai.",
+                "Mampu berkomunikasi dan bekerja sama.",
+                "Mengisi formulir pendaftaran."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Benefit",
+          "teks": "Yang kamu dapatkan:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Pengembangan minat dan bakat.",
+                "Pengalaman berorganisasi.",
+                "Relasi lintas program studi."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Periode Pendaftaran",
+          "teks": "Jadwal mengikuti informasi pada poster.",
+          "kelompok": []
+        },
+        {
+          "judul": "Link Pendaftaran",
+          "teks": "Tautan pendaftaran belum tersedia (data contoh).",
+          "kelompok": []
+        },
+        {
+          "judul": "Contact Us",
+          "teks": "info@cappo.test (contoh)",
+          "kelompok": []
+        }
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "title": "Program Magang Mandiri",
+    "category": "Magang",
+    "interests": [],
+    "description": "Kesempatan magang selama empat bulan bagi mahasiswa untuk memperoleh pengalaman kerja, mengembangkan keterampilan profesional, dan menerapkan ilmu di dunia industri.",
+    "status": "Dibuka",
+    "image": "img/poster/magang-mandiri.jpg",
+    "detail": {
+      "pembuka": [
+        "Kesempatan magang selama empat bulan bagi mahasiswa untuk memperoleh pengalaman kerja, mengembangkan keterampilan profesional, dan menerapkan ilmu di dunia industri.",
+        "Catatan: rincian di halaman ini adalah data contoh untuk keperluan tugas."
+      ],
+      "bagian": [
+        {
+          "judul": "Tanggung Jawab",
+          "teks": "Gambaran kegiatan yang akan kamu ikuti:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mengerjakan tugas sesuai posisi yang dipilih.",
+                "Berkoordinasi dengan pembimbing secara berkala.",
+                "Menyusun laporan akhir magang."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Persyaratan Pendaftaran",
+          "teks": "Persyaratan umum calon peserta:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mahasiswa aktif Telkom University.",
+                "Berkomitmen mengikuti kegiatan sampai selesai.",
+                "Mampu berkomunikasi dan bekerja sama.",
+                "Mengisi formulir pendaftaran."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Benefit",
+          "teks": "Yang kamu dapatkan:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Pengalaman kerja nyata.",
+                "Bimbingan dari pembimbing.",
+                "Sertifikat magang."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Periode Pendaftaran",
+          "teks": "Jadwal mengikuti informasi pada poster.",
+          "kelompok": []
+        },
+        {
+          "judul": "Link Pendaftaran",
+          "teks": "Tautan pendaftaran belum tersedia (data contoh).",
+          "kelompok": []
+        },
+        {
+          "judul": "Contact Us",
+          "teks": "info@cappo.test (contoh)",
+          "kelompok": []
+        }
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "title": "Open Recruitment UKM Olahraga",
+    "category": "UKM",
+    "interests": [],
+    "description": "Kesempatan bagi mahasiswa untuk bergabung dengan berbagai cabang olahraga, mengembangkan bakat, dan meningkatkan keterampilan serta kerja sama tim.",
+    "status": "Dibuka",
+    "image": "img/poster/ukm-olahraga.jpg",
+    "detail": {
+      "pembuka": [
+        "Kesempatan bagi mahasiswa untuk bergabung dengan berbagai cabang olahraga, mengembangkan bakat, dan meningkatkan keterampilan serta kerja sama tim.",
+        "Catatan: rincian di halaman ini adalah data contoh untuk keperluan tugas."
+      ],
+      "bagian": [
+        {
+          "judul": "Kegiatan Anggota",
+          "teks": "Gambaran kegiatan yang akan kamu ikuti:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mengikuti latihan atau pertemuan rutin.",
+                "Terlibat dalam program kerja UKM.",
+                "Berpartisipasi dalam kegiatan atau lomba."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Persyaratan Pendaftaran",
+          "teks": "Persyaratan umum calon peserta:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mahasiswa aktif Telkom University.",
+                "Berkomitmen mengikuti kegiatan sampai selesai.",
+                "Mampu berkomunikasi dan bekerja sama.",
+                "Mengisi formulir pendaftaran."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Benefit",
+          "teks": "Yang kamu dapatkan:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Pengembangan minat dan bakat.",
+                "Pengalaman berorganisasi.",
+                "Relasi lintas program studi."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Periode Pendaftaran",
+          "teks": "Jadwal mengikuti informasi pada poster.",
+          "kelompok": []
+        },
+        {
+          "judul": "Link Pendaftaran",
+          "teks": "Tautan pendaftaran belum tersedia (data contoh).",
+          "kelompok": []
+        },
+        {
+          "judul": "Contact Us",
+          "teks": "info@cappo.test (contoh)",
+          "kelompok": []
+        }
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "title": "Open Recruitment Relawan Kemandirian Region Jember",
+    "category": "Volunteer",
+    "interests": [],
+    "description": "Kesempatan bergabung sebagai pengurus organisasi relawan untuk mengembangkan kepemimpinan, kerja sama tim, dan berkontribusi dalam kegiatan sosial masyarakat.",
+    "status": "Dibuka",
+    "image": "img/poster/relawan-jember.jpg",
+    "detail": {
+      "pembuka": [
+        "Kesempatan bergabung sebagai pengurus organisasi relawan untuk mengembangkan kepemimpinan, kerja sama tim, dan berkontribusi dalam kegiatan sosial masyarakat.",
+        "Catatan: rincian di halaman ini adalah data contoh untuk keperluan tugas."
+      ],
+      "bagian": [
+        {
+          "judul": "Tugas Relawan",
+          "teks": "Gambaran kegiatan yang akan kamu ikuti:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Membantu persiapan dan pelaksanaan kegiatan di lapangan.",
+                "Mendampingi peserta atau masyarakat sasaran.",
+                "Mendokumentasikan kegiatan dan membuat laporan singkat."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Persyaratan Pendaftaran",
+          "teks": "Persyaratan umum calon peserta:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Mahasiswa aktif Telkom University.",
+                "Berkomitmen mengikuti kegiatan sampai selesai.",
+                "Mampu berkomunikasi dan bekerja sama.",
+                "Mengisi formulir pendaftaran."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Benefit",
+          "teks": "Yang kamu dapatkan:",
+          "kelompok": [
+            {
+              "nama": "",
+              "poin": [
+                "Sertifikat relawan.",
+                "Pengalaman sosial dan kerja tim.",
+                "Relasi baru dengan sesama relawan."
+              ]
+            }
+          ]
+        },
+        {
+          "judul": "Periode Pendaftaran",
+          "teks": "Jadwal mengikuti informasi pada poster.",
+          "kelompok": []
+        },
+        {
+          "judul": "Link Pendaftaran",
+          "teks": "Tautan pendaftaran belum tersedia (data contoh).",
+          "kelompok": []
+        },
+        {
+          "judul": "Contact Us",
+          "teks": "info@cappo.test (contoh)",
+          "kelompok": []
+        }
+      ]
+    }
   }
 ]
